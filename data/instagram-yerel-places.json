@@ -1,0 +1,3035 @@
+[
+ {
+  "id": "sir-winston-kepez",
+  "ad": "Sir Winston Pub",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı · pub",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Boğazkent, İbrahim Terzioğlu Cd. No:1, 17010 Kepez/Çanakkale Merkez/Çanakkale",
+  "lat": 40.1120052,
+  "lng": 26.4029459,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kepez'de boğaz manzarasına karşı kahvaltı ve akşam için pub.",
+  "web": null,
+  "instagram": "https://www.instagram.com/canakkalesirwinston/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sir%20Winston%20Pub%2C%20Bo%C4%9Fazkent%2C%20%C4%B0brahim%20Terzio%C4%9Flu%20Cd.%20No%3A1%2C%2017010%20Kepez/%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DfudiQQNPYt/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DXhcerbRCfz/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "boss-the-barbecue",
+  "ad": "Boss The Barbecue",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Et · barbekü",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevat Paşa Mah. Bahriye Üçok Cd. No:31/B, Çanakkale Merkez",
+  "lat": 40.1567298,
+  "lng": 26.4151386,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Anne-oğulun işlettiği, fiyat-performansıyla öne çıkan et ve barbekü restoranı; Cevat Paşa Mah. Bahriye Üçok Cd.",
+  "web": null,
+  "instagram": "https://www.instagram.com/bossthebarbecue/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Boss%20The%20Barbecue%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DaDbURrNPX-/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/Dehmx8oRDIE/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "boss-the-pizza",
+  "ad": "Boss The Pizza",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevat Paşa, Bahriye Üçok Cd. no:31/A, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1567298,
+  "lng": 26.4151386,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sınırsız pizza konseptiyle bilinen pizzacı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/bossthepizzacanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Boss%20The%20Pizza%2C%20Cevat%20Pa%C5%9Fa%2C%20Bahriye%20%C3%9C%C3%A7ok%20Cd.%20no%3A31/A%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Der58sUxIKK/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "nonna-canakkale",
+  "ad": "NONNA Kahvaltı & Pizza",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı · pizza",
+  "bolge": "Çanakkale Merkez",
+  "adres": null,
+  "lat": 40.1551426,
+  "lng": 26.4095242,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kahvaltı ve pizza; deve sucuklu pizzası ilgi çekiyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/nonnacanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=NONNA%20Kahvalt%C4%B1%20%26%20Pizza%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/Deq9X7ztkpI/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "yadigar-kofte",
+  "ad": "Yadigar Köfte (Gastroport)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Esnaf lokantası · köfte",
+  "bolge": "Çanakkale Merkez",
+  "adres": null,
+  "lat": 40.1147492,
+  "lng": 26.4082699,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gastroport'ta eski esnaf lokantası havasında köfte ve sulu yemek.",
+  "web": null,
+  "instagram": "https://www.instagram.com/yadigarkofte.gastroport/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yadigar%20K%C3%B6fte%20%28Gastroport%29%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbLkPn4tpEu/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "uskup-ciger",
+  "ad": "Üsküp Ciğer",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Arnavut ciğeri · sandviç",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Tekke Sk. No:2, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1486599,
+  "lng": 26.4026627,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Butik ciğerci: Arnavut ciğeri ve loçka sandviç öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/uskupciger/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%9Csk%C3%BCp%20Ci%C4%9Fer%2C%20Kemalpa%C5%9Fa%2C%20Tekke%20Sk.%20No%3A2%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Dfz8yiVxk7j/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DdUMnVsRWSJ/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "liora-esenler",
+  "ad": "Liora Patisserie",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Tatlı · kahvaltı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Esenler, 108. Sok No:2/4, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1652494,
+  "lng": 26.4264153,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Esenler 60 Metrelik Yol'da; tatlılar siparişle hazırlanıyor, kahvaltı da var.",
+  "web": null,
+  "instagram": "https://www.instagram.com/liora.tr/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Liora%20Patisserie%2C%20Esenler%2C%20108.%20Sok%20No%3A2/4%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DfsPlJ2xQQV/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DcjWujWRCxF/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "federal-kepez",
+  "ad": "Federal Coffee Co. (Kepez)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe · gastronomi geceleri",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Hamidiye Mah. Rauf Denktaş Cad. Bulvar İş ve Konut Sitesi No:20, 17100 Kepez/Çanakkale",
+  "lat": 40.0985053,
+  "lng": 26.4149154,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kepez Ahali Sokak'ta; cuma günleri et döner ve dünya mutfağı geceleri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/federalkepez/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Federal%20Coffee%20Co.%20%28Kepez%29%2C%20Hamidiye%20Mah.%20Rauf%20Denkta%C5%9F%20Cad.%20Bulvar%20%C4%B0%C5%9F%20ve%20Konut%20Sitesi%20No%3A20%2C%2017100%20Kepez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DgNwI0kx7oc/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DQmT1weivmj/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "mut-canakkale",
+  "ad": "Mut Çanakkale",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe · tatlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Eski Mahkeme Sk. No:14, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1480915,
+  "lng": 26.4012546,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Antik Mısır konseptli kafe; Kemalpaşa Mah. Eski Mahkeme Sk. No:14.",
+  "web": null,
+  "instagram": "https://www.instagram.com/mutcanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mut%20%C3%87anakkale%2C%20Kemalpa%C5%9Fa%2C%20Eski%20Mahkeme%20Sk.%20No%3A14%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DgF-Z2zxgJ1/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "aspava-bufe-bomba",
+  "ad": "Aspava Büfe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bomba",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Küçük Hamam Sk. No:28, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1470019,
+  "lng": 26.4034584,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Selahi Aksoy Pasajı'nda; Çanakkale'nin bomba sandviçi için önerilen yerlerden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Aspava%20B%C3%BCfe%2C%20Kemalpa%C5%9Fa%2C%20K%C3%BC%C3%A7%C3%BCk%20Hamam%20Sk.%20No%3A28%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DfnLswcx02i/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "bol-doner-haus",
+  "ad": "Bol Döner Haus",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Döner",
+  "bolge": "Çanakkale Merkez",
+  "adres": "İsmetpaşa, Eski Havra Sk. No:4, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1464812,
+  "lng": 26.4047823,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Alman usulü, içi dolu döner.",
+  "web": null,
+  "instagram": "https://www.instagram.com/boldonerhaus/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bol%20D%C3%B6ner%20Haus%2C%20%C4%B0smetpa%C5%9Fa%2C%20Eski%20Havra%20Sk.%20No%3A4%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DfP5phdRUwR/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "fitkova",
+  "ad": "Fitkova",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Sağlıklı yemek",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Lise Cd. No:20, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1493944,
+  "lng": 26.405003,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kadın girişimcinin açtığı sağlıklı öğün mekanı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/fitkova17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Fitkova%2C%20Kemalpa%C5%9Fa%2C%20Lise%20Cd.%20No%3A20%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DeM_PzaRWLD/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "babakale-balik-gastroport",
+  "ad": "Babakale Balık (Gastroport)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, Atatürk Cd. No:350 İç kapı:7, 17020 Çanakkale Merkez/Çanakkale",
+  "lat": 40.114208,
+  "lng": 26.407714,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gastroport'ta denize nazır, alkolsüz balık restoranı; mısırlı ekmeği öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/babakalebalik.gastroport/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Babakale%20Bal%C4%B1k%20%28Gastroport%29%2C%20Barbaros%2C%20Atat%C3%BCrk%20Cd.%20No%3A350%20%C4%B0%C3%A7%20kap%C4%B1%3A7%2C%2017020%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DdW04iMRvrI/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DYXgjyPRCa_/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "madame-rika-manti",
+  "ad": "Madam Erika Mantı ve Cafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Mantı · yağlama",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Hamidiye Mah. Uğur Mumcu Cad, Oğuz Kağan Sk. No:20/B, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.0965639,
+  "lng": 26.4055961,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yağlama ve Kayseri mantısı öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/madamerikamanticafe/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Madam%20Erika%20Mant%C4%B1%20ve%20Cafe%2C%20Hamidiye%20Mah.%20U%C4%9Fur%20Mumcu%20Cad%2C%20O%C4%9Fuz%20Ka%C4%9Fan%20Sk.%20No%3A20/B%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DdUMnVsRWSJ/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "miray-corba",
+  "ad": "Miray Çorba Salonu",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Çorba",
+  "bolge": "Çanakkale Merkez",
+  "adres": "İsmetpaşa, Aynalı Çeşme Sk. no39/A, 17010 Çanakkale Merkez/Çanakkale",
+  "lat": 40.14643,
+  "lng": 26.406824,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kelle paça çorbası öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/miray_corba_salonu/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Miray%20%C3%87orba%20Salonu%2C%20%C4%B0smetpa%C5%9Fa%2C%20Aynal%C4%B1%20%C3%87e%C5%9Fme%20Sk.%20no39/A%2C%2017010%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DdUMnVsRWSJ/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "asmaalti",
+  "ad": "Asmaaltı (koruk suyu)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Koruk suyu",
+  "bolge": "Çanakkale Merkez",
+  "adres": null,
+  "lat": 40.1461076,
+  "lng": 26.4027854,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Koruk suyu öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/asmaalti17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Asmaalt%C4%B1%20%28koruk%20suyu%29%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DdUMnVsRWSJ/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "goya-chocolatier",
+  "ad": "Goya Chocolatier",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Çikolata",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevat Paşa, Efe Sk. 10/2, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1555218,
+  "lng": 26.4145736,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "El yapımı çikolata; iki yerel hesabın da önerisi.",
+  "web": null,
+  "instagram": "https://www.instagram.com/goyachocolatier/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Goya%20Chocolatier%2C%20Cevat%20Pa%C5%9Fa%2C%20Efe%20Sk.%2010/2%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DdUMnVsRWSJ/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ekspress-kahvalti",
+  "ad": "Ekspress Sandviç & Kahvaltı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı · sandviç",
+  "bolge": "Çanakkale Merkez",
+  "adres": null,
+  "lat": 40.1475396,
+  "lng": 26.4022949,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Soğuk sandviç öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/ekspresskahvalticanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ekspress%20Sandvi%C3%A7%20%26%20Kahvalt%C4%B1%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DdUMnVsRWSJ/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "point-garden",
+  "ad": "Point Garden",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı · restoran",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cumhuriyet Mah. Şenkartal Cd. 19. Sk. No:19 Kepez, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1035444,
+  "lng": 26.3924143,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kepez'de boğaza sıfır; kahvaltı ve öğle yemeği.",
+  "web": null,
+  "instagram": "https://www.instagram.com/pointgardencanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Point%20Garden%2C%20Cumhuriyet%20Mah.%20%C5%9Eenkartal%20Cd.%2019.%20Sk.%20No%3A19%20Kepez%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DcmArEQRWyB/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DXuM9LNRfCY/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "vento-by-fiore",
+  "ad": "Vento Pizzeria (Gastroport)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Napoliten pizza · İtalyan",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, Atatürk Cd. No: 350/3, 17020 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1152832,
+  "lng": 26.4076771,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gastroport'ta boğaz manzarasında Napoliten pizza ve İtalyan mutfağı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/ventobyfiore/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vento%20Pizzeria%20%28Gastroport%29%2C%20Barbaros%2C%20Atat%C3%BCrk%20Cd.%20No%3A%20350/3%2C%2017020%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DfPnXaGtw1Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DcT7pxmxDkC/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "gastroport",
+  "ad": "Gastroport",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Yeme-içme alanı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, Atatürk Cd. No:350, Çanakkale Merkez",
+  "lat": 40.1147492,
+  "lng": 26.4082699,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kordon üzerinde çok sayıda restoran ve kafenin bir arada olduğu yeme-içme alanı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/gastroport.official/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gastroport%2C%20Barbaros%2C%20Atat%C3%BCrk%20Cd.%20No%3A350%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZiM0gdOEeb/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DbLkPn4tpEu/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "cafe-du-port-beach",
+  "ad": "Cafe du Port Beach",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Beach · restoran",
+  "bolge": "Çanakkale Merkez",
+  "adres": "İzmir Caddesi No:320, 17100 Güzelyalı/Çanakkale Merkez/Çanakkale",
+  "lat": 40.0445213,
+  "lng": 26.3465754,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Merkeze ~20 dakika, Güzelyalı'da denize girilebilen beach.",
+  "web": null,
+  "instagram": "https://www.instagram.com/cafeduportbeach/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Cafe%20du%20Port%20Beach%2C%20%C4%B0zmir%20Caddesi%20No%3A320%2C%2017100%20G%C3%BCzelyal%C4%B1/%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbJNKhmxCWp/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "koman-dardanelles",
+  "ad": "The Komana Dardanelles",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Beach · restoran",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Dardanos, Çanakkale Merkez",
+  "lat": 40.0809331,
+  "lng": 26.3653831,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Dardanos'ta, merkeze 15 dakika; havuz, deniz ve boğaz manzarası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/thekomanadardanelles/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=The%20Komana%20Dardanelles%2C%20Dardanos%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Dax3LlXNxYN/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DbEN3WPxIAq/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "sista-canakkale",
+  "ad": "Sista",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Focaccia sandviç",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevat Paşa, İnönü Cd. No:76, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.151252,
+  "lng": 26.4081052,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Focaccia sandviçler ve sağlıklı aperatifler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sistacanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sista%2C%20Cevat%20Pa%C5%9Fa%2C%20%C4%B0n%C3%B6n%C3%BC%20Cd.%20No%3A76%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DXY3Gddje3s/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DbBpruqRZ5w/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "fogo-canakkale",
+  "ad": "Fogo",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ocakbaşı · mangal",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, Barış Kordonu no:53, 17020 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1282249,
+  "lng": 26.4080061,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yeni Kordon'da gün batımına karşı mangallı masalar, ocakbaşı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/fogocanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Fogo%2C%20Barbaros%2C%20Bar%C4%B1%C5%9F%20Kordonu%20no%3A53%2C%2017020%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DXoTkPFjbGl/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DavnkITxyst/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "sirin-kokorec",
+  "ad": "Şirin Kokoreç",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kokoreç",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Dibek Sk. 2/B, 17010 Çanakkale Merkez/Çanakkale",
+  "lat": 40.149151,
+  "lng": 26.403366,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Keşan'daki ünlü kokoreççinin Çanakkale şubesi.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sirinkokoreccanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eirin%20Kokore%C3%A7%2C%20Kemalpa%C5%9Fa%2C%20Dibek%20Sk.%202/B%2C%2017010%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DatD3TaRQP3/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "guzergah-yemek",
+  "ad": "Güzergah Yemek",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ev yemekleri · zeytinyağlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Tekke Sk. no:15, Çanakkale Merkez/Çanakkale",
+  "lat": 40.1488466,
+  "lng": 26.4027932,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Tekke Sokak'ta uygun fiyatlı zeytinyağlılar ve ev yemekleri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/guzergah.yemek/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCzergah%20Yemek%2C%20Kemalpa%C5%9Fa%2C%20Tekke%20Sk.%20no%3A15%2C%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DagMdeDOjbh/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "martins-coffee",
+  "ad": "Martin's Coffee",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Eski Mahkeme Sk. No:3/A, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1483077,
+  "lng": 26.4009243,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Eski Mahkeme Sokak'ta, içindeki ağaç korunarak tasarlanmış kafe.",
+  "web": null,
+  "instagram": "https://www.instagram.com/martinscoffeetr/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Martin%27s%20Coffee%2C%20Kemalpa%C5%9Fa%2C%20Eski%20Mahkeme%20Sk.%20No%3A3/A%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaN_ahzOXHT/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "little-buddha",
+  "ad": "Little Buddha (Gastroport)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Uzak Doğu",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros Mh. Atatürk Cd. No:350 (Gastroport), Çanakkale",
+  "lat": 40.1148781,
+  "lng": 26.4081331,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gastroport'ta Uzak Doğu mutfağı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/littlebuddhatr/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Little%20Buddha%20%28Gastroport%29%2C%20Barbaros%20Mh.%20Atat%C3%BCrk%20Cd.%20No%3A350%20%28Gastroport%29%2C%20%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZiM0gdOEeb/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "soon-more-and-more",
+  "ad": "Soon More and More",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Napoliten pizza · şef mutfağı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Hamidiye, Fatih Cd. 27C, 17100 Kepez/Çanakkale Merkez/Çanakkale",
+  "lat": 40.0962206,
+  "lng": 26.4083442,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ekşi mayalı Napoliten pizza; yerel ürünler modern yorumla.",
+  "web": null,
+  "instagram": "https://www.instagram.com/soonmoreandmore/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Soon%20More%20and%20More%2C%20Hamidiye%2C%20Fatih%20Cd.%2027C%2C%2017100%20Kepez/%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZNqah-ordy/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DZc-DHltaXU/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "fedora-restaurant",
+  "ad": "Fedora Restaurant (Kolin Otel)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran · gün batımı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Boğazkent, Atatürk Cd. No:2, 17100 Kepez/Çanakkale Merkez/Çanakkale",
+  "lat": 40.1127243,
+  "lng": 26.406218,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kolin Otel'de, şehri boydan boya gören gün batımı manzaralı restoran.",
+  "web": null,
+  "instagram": "https://www.instagram.com/fedorarestaurant/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Fedora%20Restaurant%20%28Kolin%20Otel%29%2C%20Bo%C4%9Fazkent%2C%20Atat%C3%BCrk%20Cd.%20No%3A2%2C%2017100%20Kepez/%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DYhzUMzM6r1/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "cafe-petra",
+  "ad": "Petra Restaurant & Cafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe",
+  "bolge": "Çanakkale Merkez",
+  "adres": null,
+  "lat": 40.1229367,
+  "lng": 26.420594,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "İzmir Yolu, Adliye yanında kafe.",
+  "web": null,
+  "instagram": "https://www.instagram.com/cafepetracanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Petra%20Restaurant%20%26%20Cafe%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DYC75UDRA4q/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "sakli-tatlar",
+  "ad": "Saklı Tatlar Fabrika",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pastane · amonyaklı ekler",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Esenler, Adnan Kahveci Cd. no:40/A, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1648645,
+  "lng": 26.4132449,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Esenler'de; eski usul amonyaklı pasta ve ekler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/saklitatlar/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sakl%C4%B1%20Tatlar%20Fabrika%2C%20Esenler%2C%20Adnan%20Kahveci%20Cd.%20no%3A40/A%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DX9yV0xxfkL/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "bplus-yenikordon",
+  "ad": "B+ Yeni Kordon",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros Mah. Barış Kordonu, Yeni Kordon 2. Sk., 17100 Çanakkale",
+  "lat": 40.131559,
+  "lng": 26.4065,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Boğaza karşı kahvaltı ve kendi ürettikleri kola.",
+  "web": null,
+  "instagram": "https://www.instagram.com/bplus_yenikordon/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=B%2B%20Yeni%20Kordon%2C%20Barbaros%20Mah.%20Bar%C4%B1%C5%9F%20Kordonu%2C%20Yeni%20Kordon%202.%20Sk.%2C%2017100%20%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DfISXiusBhP/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "arada-balikevi",
+  "ad": "Arada Balık Evi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Boğazkent Mah. 7. Cadde No:10 Kepez, 17110 Çanakkale Merkez/Çanakkale",
+  "lat": 40.107976,
+  "lng": 26.4014333,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kepez'de genç bir çiftin işlettiği balıkçı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/aradabalikevi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Arada%20Bal%C4%B1k%20Evi%2C%20Bo%C4%9Fazkent%20Mah.%207.%20Cadde%20No%3A10%20Kepez%2C%2017110%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DadLeOJKaYf/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "bertha-table",
+  "ad": "Bertha (Gastroport)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şef restoranı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, Atatürk Cd. No:350/24 (Gastroport), 17020 Çanakkale Merkez/Çanakkale",
+  "lat": 40.114208,
+  "lng": 26.407714,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yeni açılan şef restoranı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/berthatable/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bertha%20%28Gastroport%29%2C%20Barbaros%2C%20Atat%C3%BCrk%20Cd.%20No%3A350/24%20%28Gastroport%29%2C%2017020%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DehOzMANLwi/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "zulal-celikel-kahvesi",
+  "ad": "Zülal Çelikel'in Kahvesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve · tatlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Fevzipaşa Mah. Çarşı Cd. No:14, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1487178,
+  "lng": 26.4002457,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1920'lerden beri açık kahve dükkanı; günlük taze tatlılar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/zulalcelikelinkahvesi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Z%C3%BClal%20%C3%87elikel%27in%20Kahvesi%2C%20Fevzipa%C5%9Fa%20Mah.%20%C3%87ar%C5%9F%C4%B1%20Cd.%20No%3A14%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "veziroglu-dondurma",
+  "ad": "Veziroğlu Dondurma",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Dondurma",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevat Paşa, Gazi Blv. 14/A, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1565533,
+  "lng": 26.4103862,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kordonun sonunda; dondurmayı alıp boğazı izleyin.",
+  "web": null,
+  "instagram": "https://www.instagram.com/veziroglu_dondurma/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Veziro%C4%9Flu%20Dondurma%2C%20Cevat%20Pa%C5%9Fa%2C%20Gazi%20Blv.%2014/A%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "uludagogullari-helva",
+  "ad": "Uludağoğulları Helvacılık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Peynir helvası",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Fevzipaşa, Çarşı Cd. No:6, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1487217,
+  "lng": 26.4000778,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çarşıda klasik ve aromalı peynir helvası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/uludagogullari_helvacilik/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Uluda%C4%9Fo%C4%9Fullar%C4%B1%20Helvac%C4%B1l%C4%B1k%2C%20Fevzipa%C5%9Fa%2C%20%C3%87ar%C5%9F%C4%B1%20Cd.%20No%3A6%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "bigali-canbaz-kofte",
+  "ad": "Bigalı Canbaz Köfte",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Biga köftesi",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Dibek Sk. No:4/A (Çanak Otel karşısı), 17010 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1490787,
+  "lng": 26.4031869,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Biga usulü yumuşak, sulu köfte.",
+  "web": null,
+  "instagram": "https://www.instagram.com/bigalicanbazkofte/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bigal%C4%B1%20Canbaz%20K%C3%B6fte%2C%20Kemalpa%C5%9Fa%2C%20Dibek%20Sk.%20No%3A4/A%20%28%C3%87anak%20Otel%20kar%C5%9F%C4%B1s%C4%B1%29%2C%2017010%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "hamursuz-firini",
+  "ad": "Hamursuz Fırını",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Fırın · boyoz",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Namık Kemal, Büyük Hamam Sk. No:34A, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1455299,
+  "lng": 26.4051642,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Tarihi fırın; güne başlamak için öneriliyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hamursuz%20F%C4%B1r%C4%B1n%C4%B1%2C%20Nam%C4%B1k%20Kemal%2C%20B%C3%BCy%C3%BCk%20Hamam%20Sk.%20No%3A34A%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "beyhan-lokantasi",
+  "ad": "Beyhan Ev Yemekleri",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Esnaf lokantası · keşkek",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.148616,
+  "lng": 26.400812,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Yılların lokantası; keşkeği öneriliyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Beyhan%20Ev%20Yemekleri%2C%20Kemalpa%C5%9Fa%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "carsi-doner",
+  "ad": "Çarşı Döner",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Döner",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Fevzipaşa, Çarşı Cd. No:96 (Garanti Bankası karşısı), 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.147267,
+  "lng": 26.401871,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çarşıda yarım ekmek döner.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87ar%C5%9F%C4%B1%20D%C3%B6ner%2C%20Fevzipa%C5%9Fa%2C%20%C3%87ar%C5%9F%C4%B1%20Cd.%20No%3A96%20%28Garanti%20Bankas%C4%B1%20kar%C5%9F%C4%B1s%C4%B1%29%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "golf-cay-bahcesi",
+  "ad": "Golf Çay Bahçesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Çay bahçesi",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevat Paşa, Gazi Blv. 12/A, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1560486,
+  "lng": 26.409566,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kordonun sonunda, boğaza bakan çay bahçesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Golf%20%C3%87ay%20Bah%C3%A7esi%2C%20Cevat%20Pa%C5%9Fa%2C%20Gazi%20Blv.%2012/A%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DZnJBh_K-bk/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "hypnose-brownie",
+  "ad": "Hypnose Brownie Kepez",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Tatlı · kahvaltı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Boğazkent, 5. Cd. No:43, 17100 Kepez/Çanakkale Merkez/Çanakkale",
+  "lat": 40.1094894,
+  "lng": 26.4009099,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kepez'de deniz kenarında brownie ve kahvaltı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/hypnose.brownie.kepez/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hypnose%20Brownie%20Kepez%2C%20Bo%C4%9Fazkent%2C%205.%20Cd.%20No%3A43%2C%2017100%20Kepez/%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DX68QwHKDzO/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DPog_NlDIQ8/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kebap-yiyelim",
+  "ad": "Kebap Yiyelim Ocakbaşı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kebap · meze",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, Atatürk Cd., 17020 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1357471,
+  "lng": 26.4083419,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Mezeleriyle öne çıkan kebapçı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kebapyiyelimocakbasi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kebap%20Yiyelim%20Ocakba%C5%9F%C4%B1%2C%20Barbaros%2C%20Atat%C3%BCrk%20Cd.%2C%2017020%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DXE3dHoirHD/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "north-bear-burger",
+  "ad": "North Bear Burger",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Burger",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros Mah. 100. Yıl Cd., Levent Sk. 16/A, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1344295,
+  "lng": 26.4059144,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Son dönemde keşfedilen burgerci.",
+  "web": null,
+  "instagram": "https://www.instagram.com/northbearburger/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=North%20Bear%20Burger%2C%20Barbaros%20Mah.%20100.%20Y%C4%B1l%20Cd.%2C%20Levent%20Sk.%2016/A%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DVtj_CbilC_/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "culto-pizzeria",
+  "ad": "Culto Pizzeria",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza · barbekü",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1481454,
+  "lng": 26.4028609,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "8 saat tütsülenmiş etle isli pizza.",
+  "web": null,
+  "instagram": "https://www.instagram.com/cultopizzeria/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Culto%20Pizzeria%2C%20Kemalpa%C5%9Fa%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DS5FYijClrm/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DMfDLpAIwLz/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "vira-balik",
+  "ad": "Vira Balık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık · meze",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Esenler, Naci Dura Sk. No:14, 17010 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1624047,
+  "lng": 26.4228377,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Okyanus lokumu ve karides mantı gibi tabaklar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/virabalik.tr/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vira%20Bal%C4%B1k%2C%20Esenler%2C%20Naci%20Dura%20Sk.%20No%3A14%2C%2017010%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DI_rHWUIf6d/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "date-cafe-burger",
+  "ad": "Date Cafe Burger",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Burger",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros, And Sk. No:1 İşyeri:1, 17100 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1239413,
+  "lng": 26.4169984,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Fiyatına göre şaşırtan burger.",
+  "web": null,
+  "instagram": "https://www.instagram.com/datecafeburger/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Date%20Cafe%20Burger%2C%20Barbaros%2C%20And%20Sk.%20No%3A1%20%C4%B0%C5%9Fyeri%3A1%2C%2017100%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/C84ugzJoLMP/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "fries-club",
+  "ad": "Fries Club (Gastroport)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Burger",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Gastroport, 17000 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1142674,
+  "lng": 26.407883,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gastroport'ta burger ve kampanyalı menüler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/friesclub.gastroport/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Fries%20Club%20%28Gastroport%29%2C%20Gastroport%2C%2017000%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/Dbc4cBVtaF0/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "hey-doner",
+  "ad": "Hey Döner",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Döner",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa, Yalı Cd. No:24/1, 17010 Çanakkale Merkez/Çanakkale",
+  "lat": 40.1491543,
+  "lng": 26.4003783,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Saat Kulesi çaprazında; 1 kiloluk burrito döner.",
+  "web": null,
+  "instagram": "https://www.instagram.com/heydonercanakkale/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hey%20D%C3%B6ner%2C%20Kemalpa%C5%9Fa%2C%20Yal%C4%B1%20Cd.%20No%3A24/1%2C%2017010%20%C3%87anakkale%20Merkez/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DctQH9ItHUD/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DctkwE7xxo2/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ulas-usta",
+  "ad": "Ulaş Usta",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı · restoran",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Esenler, Ahmet Piriştina Cd. Tekin Fours Sitesi B Blok No:4, 17100 Çanakkale",
+  "lat": 40.1646266,
+  "lng": 26.4271566,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kahvaltıdan akşam yemeğine geniş menü.",
+  "web": null,
+  "instagram": "https://www.instagram.com/ulasusta17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ula%C5%9F%20Usta%2C%20Esenler%2C%20Ahmet%20Piri%C5%9Ftina%20Cd.%20Tekin%20Fours%20Sitesi%20B%20Blok%20No%3A4%2C%2017100%20%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DZvGiyytDnP/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "demir-eriten-cesmesi",
+  "ad": "Demir Eriten Çeşmesi",
+  "kategori": "kultur",
+  "alt_kategori": "Tarihi çeşme",
+  "bolge": "Çanakkale Merkez",
+  "adres": null,
+  "lat": 40.0525458,
+  "lng": 26.6591158,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çanakkale-Çan yolu üzerinde, adını demiri bile erittiği rivayetinden alan çeşme.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Demir%20Eriten%20%C3%87e%C5%9Fmesi%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DekLqoTtk1p/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "gelibolu-oncu-kadin-mutfagi",
+  "ad": "Gelibolu Öncü Kadın Mutfağı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ev yemekleri · kooperatif",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Gazi Süleymanpaşa Mah. Menekşe Sk. No:29 D:1A, 17502 Gelibolu/Çanakkale",
+  "lat": 40.4163138,
+  "lng": 26.6631895,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kadın kooperatifinin lokantası; sarmaları çok övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/gelibolu.oncukadinmutfagi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gelibolu%20%C3%96nc%C3%BC%20Kad%C4%B1n%20Mutfa%C4%9F%C4%B1%2C%20Gazi%20S%C3%BCleymanpa%C5%9Fa%20Mah.%20Menek%C5%9Fe%20Sk.%20No%3A29%20D%3A1A%2C%2017502%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "gelibolu-balik-restaurant",
+  "ad": "Gelibolu Balık Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık · meze",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Piri Reis Meydanı No:2, Gelibolu Feribot İskelesi, 17500 Gelibolu/Çanakkale",
+  "lat": 40.4054946,
+  "lng": 26.6699816,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "45 yıllık balıkçı; deniz ürünleri meze tabağı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/gelibolubalikrestaurant/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gelibolu%20Bal%C4%B1k%20Restaurant%2C%20Piri%20Reis%20Meydan%C4%B1%20No%3A2%2C%20Gelibolu%20Feribot%20%C4%B0skelesi%2C%2017500%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kavurmam-717",
+  "ad": "Kavurmam 7.17",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Sokak lezzeti",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Camiikebir, Pazar Yeri Sk. No:27, 17500 Gelibolu/Çanakkale",
+  "lat": 40.4074003,
+  "lng": 26.6729023,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Köy ürünleriyle uygun fiyatlı sokak lezzeti.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kavurmam7.17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kavurmam%207.17%2C%20Camiikebir%2C%20Pazar%20Yeri%20Sk.%20No%3A27%2C%2017500%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "pizza-piano-napoli",
+  "ad": "Pizza Piano Napoli",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Alaeddin, Kore Kahramanlar Cd. 5 1/B. Sokak, 17500 Gelibolu/Çanakkale",
+  "lat": 40.4094963,
+  "lng": 26.6593791,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İparoneriyor'a göre Çanakkale'nin en iyi pizzacılarından.",
+  "web": null,
+  "instagram": "https://www.instagram.com/pizzapianonapoli/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Piano%20Napoli%2C%20Alaeddin%2C%20Kore%20Kahramanlar%20Cd.%205%201/B.%20Sokak%2C%2017500%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   },
+   {
+    "url": "https://www.instagram.com/p/DaVq8ONM_Dt/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "zafer-peynir-helvasi",
+  "ad": "Tarihi Zafer Peynir Helvacısı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Peynir helvası",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": null,
+  "lat": 40.4063805,
+  "lng": 26.6725284,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gelibolu'nun olmazsa olmazı peynir helvası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/zafergelibolu/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Zafer%20Peynir%20Helvac%C4%B1s%C4%B1%2C%20Gelibolu%20Yar%C4%B1madas%C4%B1",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "sefa-dondurma",
+  "ad": "Sefa Dondurma",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Dondurma",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Alaeddin, Atatürk Meydanı No:2, 17500 Gelibolu/Çanakkale",
+  "lat": 40.4059609,
+  "lng": 26.6706123,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gelibolu'da öne çıkan dondurmacı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sefadondurma/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sefa%20Dondurma%2C%20Alaeddin%2C%20Atat%C3%BCrk%20Meydan%C4%B1%20No%3A2%2C%2017500%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ocak-lokantasi-gelibolu",
+  "ad": "Ocak Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Et döner",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Camiikebir, Pazar Yeri Sk. 1d, 17500 Gelibolu/Çanakkale",
+  "lat": 40.407813,
+  "lng": 26.6728651,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Et döneri öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/ocaklokantasi1988/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ocak%20Lokantas%C4%B1%2C%20Camiikebir%2C%20Pazar%20Yeri%20Sk.%201d%2C%2017500%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "dusevi-bistro",
+  "ad": "Düşevi Bistro",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe · burger",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Hoca Hamza, Miralay Şefik Aker 4. Sk. No:4, 17500 Gelibolu/Çanakkale",
+  "lat": 40.4051589,
+  "lng": 26.6730722,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gün batımı ve burger.",
+  "web": null,
+  "instagram": "https://www.instagram.com/dusevibistro/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%BC%C5%9Fevi%20Bistro%2C%20Hoca%20Hamza%2C%20Miralay%20%C5%9Eefik%20Aker%204.%20Sk.%20No%3A4%2C%2017500%20Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kalabalik-meyhane",
+  "ad": "Kalabalık by Stathis (meyhane)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Meyhane",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": null,
+  "lat": 40.4052578,
+  "lng": 26.6715166,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Liman içindeki meyhane.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kalabalikgelibolu/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kalabal%C4%B1k%20by%20Stathis%20%28meyhane%29%2C%20Gelibolu%20Yar%C4%B1madas%C4%B1",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DLP2KIcIGQ9/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "konakoglu-1924",
+  "ad": "Konakoğlu 1924",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Sulu yemek · yol üstü",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Hürriyet, Malkara-Çanakkale Otoyolu, 17502 Kavakköy/Gelibolu/Çanakkale",
+  "lat": 40.6036995,
+  "lng": 26.9033102,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İstanbul yolu üzerinde sulu yemek durağı; kuru fasulyesi övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/konakoglu1924gelibolu/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Konako%C4%9Flu%201924%2C%20H%C3%BCrriyet%2C%20Malkara-%C3%87anakkale%20Otoyolu%2C%2017502%20Kavakk%C3%B6y/Gelibolu/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Dc3-uV_xxxe/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kilitbahir-yali-balik",
+  "ad": "Kilitbahir Yalı Balık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "17902 Kilidülbahir/Eceabat/Çanakkale",
+  "lat": 40.1485941,
+  "lng": 26.3796816,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çanakkale'den 15 dakikalık vapurla Kilitbahir'de balık.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kilitbahiryalibalik/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kilitbahir%20Yal%C4%B1%20Bal%C4%B1k%2C%2017902%20Kilid%C3%BClbahir/Eceabat/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaNuABgqGvb/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kilitbahir-kale-mola",
+  "ad": "Kilitbahir Kale Mola",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Cumhuriyet, Havuzlar Sk. No:1, 17900 Kilidülbahir/Eceabat/Çanakkale",
+  "lat": 40.1469797,
+  "lng": 26.3791244,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kilitbahir Kalesi yanında mola yeri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kilitbahirkalemola/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kilitbahir%20Kale%20Mola%2C%20Cumhuriyet%2C%20Havuzlar%20Sk.%20No%3A1%2C%2017900%20Kilid%C3%BClbahir/Eceabat/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaNuABgqGvb/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kilitbahir-manticisi",
+  "ad": "Kilitbahir Mantıcısı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Mantı · köy esnafı",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Çarşı Cd., 17910 Kilidülbahir/Eceabat/Çanakkale",
+  "lat": 40.1486231,
+  "lng": 26.3780648,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Köy esnafının mantıcısı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kilitbahir_manticisi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kilitbahir%20Mant%C4%B1c%C4%B1s%C4%B1%2C%20%C3%87ar%C5%9F%C4%B1%20Cd.%2C%2017910%20Kilid%C3%BClbahir/Eceabat/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaNuABgqGvb/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "zargana-tatil-koyu",
+  "ad": "Zargana Tatil Köyü",
+  "kategori": "konaklama",
+  "alt_kategori": "Tatil köyü · restoran",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Yalı Cd. 23/3, 17902 Kilidülbahir/Eceabat/Çanakkale",
+  "lat": 40.142202,
+  "lng": 26.37728,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kilitbahir'de tatil köyü ve restoran.",
+  "web": null,
+  "instagram": "https://www.instagram.com/zargana_tatilkoyu/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Zargana%20Tatil%20K%C3%B6y%C3%BC%2C%20Yal%C4%B1%20Cd.%2023/3%2C%2017902%20Kilid%C3%BClbahir/Eceabat/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaNuABgqGvb/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "elif-lokantasi-lapseki",
+  "ad": "Elif Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Esnaf lokantası",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Cumhuriyet, Hürriyet Cd. No:3, 17800 Lapseki/Çanakkale",
+  "lat": 40.3442344,
+  "lng": 26.6850414,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Lapseki'de 5 kuşaktır süren, 150 yıllık lokanta.",
+  "web": null,
+  "instagram": "https://www.instagram.com/elif.lokantasi_since_1887/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Elif%20Lokantas%C4%B1%2C%20Cumhuriyet%2C%20H%C3%BCrriyet%20Cd.%20No%3A3%2C%2017800%20Lapseki/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DUipvXdimxY/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kordon-kanat",
+  "ad": "Kordon Kanat",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kanat",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Cumhuriyet, Güzelyalı Cd. No:2 (Yeni Kordon), 17800 Lapseki/Çanakkale",
+  "lat": 40.3415575,
+  "lng": 26.6740378,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Lapseki'nin ünlü kanatçısı; yoğurt sosu övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kordonkanat/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kordon%20Kanat%2C%20Cumhuriyet%2C%20G%C3%BCzelyal%C4%B1%20Cd.%20No%3A2%20%28Yeni%20Kordon%29%2C%2017800%20Lapseki/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DUipvXdimxY/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "donercim-lapseki",
+  "ad": "Dönercim",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Odun ateşinde döner",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Gazi Süleyman Paşa, Çanakkale Cd. No:1, 17800 Lapseki/Çanakkale",
+  "lat": 40.3422111,
+  "lng": 26.6817154,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Odun ateşinde yaprak döner.",
+  "web": null,
+  "instagram": "https://www.instagram.com/donercimm17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6nercim%2C%20Gazi%20S%C3%BCleyman%20Pa%C5%9Fa%2C%20%C3%87anakkale%20Cd.%20No%3A1%2C%2017800%20Lapseki/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DUipvXdimxY/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "blackville-lapseki",
+  "ad": "Blackville Coffee Lapseki",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve · ev yapımı tatlı",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Gazi Süleyman Paşa, Güzelyalı Caddesi No:45, 17800 Lapseki/Çanakkale",
+  "lat": 40.3406682,
+  "lng": 26.6736001,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ev yapımı tatlılarıyla soluklanma durağı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/blackville_lapseki/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Blackville%20Coffee%20Lapseki%2C%20Gazi%20S%C3%BCleyman%20Pa%C5%9Fa%2C%20G%C3%BCzelyal%C4%B1%20Caddesi%20No%3A45%2C%2017800%20Lapseki/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DUipvXdimxY/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "acar-balik-lapseki",
+  "ad": "Acar Balık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Cumhuriyet, Menderes Cd. No:1, 17800 Lapseki/Çanakkale",
+  "lat": 40.3477774,
+  "lng": 26.683866,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gestaş iskelesi yanında; balık çorbası ve fırın helva.",
+  "web": null,
+  "instagram": "https://www.instagram.com/acar.balik/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Acar%20Bal%C4%B1k%2C%20Cumhuriyet%2C%20Menderes%20Cd.%20No%3A1%2C%2017800%20Lapseki/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DUipvXdimxY/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "lampsakos-lavanta",
+  "ad": "Lampsakos Lavanta",
+  "kategori": "gezi",
+  "alt_kategori": "Lavanta bahçesi",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Dalyan, 8PX2+Q6, 17800 Lapseki/Çanakkale",
+  "lat": 40.3494444,
+  "lng": 26.7005,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Lapseki'de lavanta bahçesi ve kendi ürünleri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/lampsakos_lavanta_/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Lampsakos%20Lavanta%2C%20Dalyan%2C%208PX2%2BQ6%2C%2017800%20Lapseki/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Db_WberxyJR/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "bag-hane",
+  "ad": "Bağhane",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza · rezervasyonla",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Mollahasanlar, Ayazma sapağı, Evciler yolu üzeri, 17700 Bayramiç/Çanakkale",
+  "lat": 39.785619,
+  "lng": 26.7143015,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yılda 2,5 ay açık, yalnız rezervasyonla giden ünlü pizzacı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/bag.hane/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ba%C4%9Fhane%2C%20Mollahasanlar%2C%20Ayazma%20sapa%C4%9F%C4%B1%2C%20Evciler%20yolu%20%C3%BCzeri%2C%2017700%20Bayrami%C3%A7/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaVq8ONM_Dt/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/Ddjs1CJuCW1/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ayse-restaurant-beach",
+  "ad": "Ayşe Restaurant Beach",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Beach · restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sazlı Altı, Assos yolu üzeri, Küçükkuyu, 17860 Çanakkale",
+  "lat": 39.5184316,
+  "lng": 26.4468743,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kuzey Ege sahil yolunda beach restoran.",
+  "web": null,
+  "instagram": "https://www.instagram.com/ayserestaurantbeach/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ay%C5%9Fe%20Restaurant%20Beach%2C%20Sazl%C4%B1%20Alt%C4%B1%2C%20Assos%20yolu%20%C3%BCzeri%2C%20K%C3%BC%C3%A7%C3%BCkkuyu%2C%2017860%20%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbscdaMqGpj/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "assos-loco",
+  "ad": "Assos Loco",
+  "kategori": "gezi",
+  "alt_kategori": "Beach",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yalı Küme Evler No:19-19A, 17980 Arıklı/Ayvacık/Çanakkale",
+  "lat": 39.5331163,
+  "lng": 26.5298417,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İzole bir beach arayanlar için.",
+  "web": null,
+  "instagram": "https://www.instagram.com/assosloco/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Loco%2C%20Yal%C4%B1%20K%C3%BCme%20Evler%20No%3A19-19A%2C%2017980%20Ar%C4%B1kl%C4%B1/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbscdaMqGpj/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "abelia-beach",
+  "ad": "Abelia Beach",
+  "kategori": "gezi",
+  "alt_kategori": "Beach · restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kayalaraltı Mevkii, Assos Sahil Yolu, Ahmetçe/Ayvacık/Çanakkale",
+  "lat": 39.5253767,
+  "lng": 26.4753913,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Küçükkuyu sahil yolunda sakin plaj.",
+  "web": null,
+  "instagram": "https://www.instagram.com/abeliabeachh/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Abelia%20Beach%2C%20Kayalaralt%C4%B1%20Mevkii%2C%20Assos%20Sahil%20Yolu%2C%20Ahmet%C3%A7e/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbscdaMqGpj/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DbknKBVKkwB/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kismet-balik-assos",
+  "ad": "Kısmet Balık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Assos sahil yolu, Yeşilyurt köyü Liman Taşı mevkii, 17860 Küçükkuyu/Ayvacık/Çanakkale",
+  "lat": 39.5394409,
+  "lng": 26.5745274,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Uzun yıllardır bölgenin bilinen balıkçısı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kismetbalikassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1smet%20Bal%C4%B1k%2C%20Assos%20sahil%20yolu%2C%20Ye%C5%9Filyurt%20k%C3%B6y%C3%BC%20Liman%20Ta%C5%9F%C4%B1%20mevkii%2C%2017860%20K%C3%BC%C3%A7%C3%BCkkuyu/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbscdaMqGpj/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DMZ5AThIdy3/",
+    "baslik": "Instagram · @iparoneriyor"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ida-house-assos",
+  "ad": "Ida House Assos",
+  "kategori": "konaklama",
+  "alt_kategori": "Otel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Küçükkuyu-Assos Sahil Yolu üzeri, Ahmetçe köyü altı, 17860 Ayvacık/Çanakkale",
+  "lat": 39.5296962,
+  "lng": 26.489959,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Üst seviye otel.",
+  "web": null,
+  "instagram": "https://www.instagram.com/idahouseassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ida%20House%20Assos%2C%20K%C3%BC%C3%A7%C3%BCkkuyu-Assos%20Sahil%20Yolu%20%C3%BCzeri%2C%20Ahmet%C3%A7e%20k%C3%B6y%C3%BC%20alt%C4%B1%2C%2017860%20Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbscdaMqGpj/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "off-assos",
+  "ad": "Off Assos",
+  "kategori": "gezi",
+  "alt_kategori": "Beach",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sahil, Agora mevkii No:11, 17980 Küçükkuyu/Ayvacık/Çanakkale",
+  "lat": 39.54104,
+  "lng": 26.5815388,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yeni açılan, hızla popülerleşen beach.",
+  "web": null,
+  "instagram": "https://www.instagram.com/offassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Off%20Assos%2C%20Sahil%2C%20Agora%20mevkii%20No%3A11%2C%2017980%20K%C3%BC%C3%A7%C3%BCkkuyu/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbscdaMqGpj/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "delice-assos",
+  "ad": "Delice Assos",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şef restoranı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Assos Aronya, Pınarlı Burun Mevkii No:263, 17862 Balabanlı/Ayvacık/Çanakkale",
+  "lat": 39.4917269,
+  "lng": 26.2033663,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Berna Şef'in mevsimine göre tabakları.",
+  "web": null,
+  "instagram": "https://www.instagram.com/delice_assos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Delice%20Assos%2C%20Assos%20Aronya%2C%20P%C4%B1narl%C4%B1%20Burun%20Mevkii%20No%3A263%2C%2017862%20Balabanl%C4%B1/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbIQzYwqHiz/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "assos-yirmiyedi",
+  "ad": "Assos Yirmiyedi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sivrice Koyu No:44, 17862 Bektaş/Ayvacık/Çanakkale",
+  "lat": 39.4679715,
+  "lng": 26.2384625,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sivrice'nin parlayan restoranlarından.",
+  "web": null,
+  "instagram": "https://www.instagram.com/assosyirmiyedi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Yirmiyedi%2C%20Sivrice%20Koyu%20No%3A44%2C%2017862%20Bekta%C5%9F/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbIQzYwqHiz/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DbBpfC6KDOV/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "maguro-canteen",
+  "ad": "Maguro Canteen",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sokakağzı, Assos Sokak, 17860 Koyunevi/Ayvacık/Çanakkale",
+  "lat": 39.4666089,
+  "lng": 26.2083521,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sokakağzı'nda genç ekibin restoranı; lahmacun ve brownie.",
+  "web": null,
+  "instagram": "https://www.instagram.com/maguro.canteen/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maguro%20Canteen%2C%20Sokaka%C4%9Fz%C4%B1%2C%20Assos%20Sokak%2C%2017860%20Koyunevi/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbIQzYwqHiz/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "satori-assos",
+  "ad": "Satori Assos",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sokakağzı, Koyunevi Köyü No:172, 17860 Koyunevi/Ayvacık/Çanakkale",
+  "lat": 39.469732,
+  "lng": 26.2108908,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sokakağzı'nda kahve ve sandviç.",
+  "web": null,
+  "instagram": "https://www.instagram.com/satoriassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Satori%20Assos%2C%20Sokaka%C4%9Fz%C4%B1%2C%20Koyunevi%20K%C3%B6y%C3%BC%20No%3A172%2C%2017860%20Koyunevi/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbIQzYwqHiz/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kosova-kofte",
+  "ad": "Kosova Köfte",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Köfte",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Korubaşı No:336, 17860 Ayvacık/Çanakkale",
+  "lat": 39.5157574,
+  "lng": 26.2620585,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Köftesi, Kemalpaşa tatlısı ve piyazı öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kosovakofte/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kosova%20K%C3%B6fte%2C%20Koruba%C5%9F%C4%B1%20No%3A336%2C%2017860%20Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbIQzYwqHiz/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "doseluna",
+  "ad": "Doseluna",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "17860 Korubaşı/Ayvacık/Çanakkale",
+  "lat": 39.4975153,
+  "lng": 26.2875473,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Bölgede iyi tarımla şarap üreten tek yer olarak anılıyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/doseluna_/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Doseluna%2C%2017860%20Koruba%C5%9F%C4%B1/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbIQzYwqHiz/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "lithos-assos",
+  "ad": "Lithos Assos",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Gün batımı · restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sandıktaşı Mevkii, Koyunevi, Sokakağzı Küme Evler No:6, Ayvacık/Çanakkale",
+  "lat": 39.481004,
+  "lng": 26.2024426,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sokakağzı'nda, Midilli'yi en yakından gören noktalardan.",
+  "web": null,
+  "instagram": "https://www.instagram.com/lithosassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Lithos%20Assos%2C%20Sand%C4%B1kta%C5%9F%C4%B1%20Mevkii%2C%20Koyunevi%2C%20Sokaka%C4%9Fz%C4%B1%20K%C3%BCme%20Evler%20No%3A6%2C%20Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Da56rvPxpUG/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "macka-restaurant-beach",
+  "ad": "Maçka Restaurant Beach",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Beach · restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sahil, Celalettin Topçu Cd. No:19, 17980 Küçükkuyu/Ayvacık/Çanakkale",
+  "lat": 39.543197,
+  "lng": 26.588927,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Denize girip denize nazır yemek yenebilen beach restoran.",
+  "web": null,
+  "instagram": "https://www.instagram.com/mackarestaurantbeach/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ma%C3%A7ka%20Restaurant%20Beach%2C%20Sahil%2C%20Celalettin%20Top%C3%A7u%20Cd.%20No%3A19%2C%2017980%20K%C3%BC%C3%A7%C3%BCkkuyu/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DaTMgFrxaIv/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "grape-beach-restaurant",
+  "ad": "Grape Beach Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Beach · restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Dalyan Köyü yolu üzeri, Cumhuriyet Cd. No:5, 17602 Ezine/Çanakkale",
+  "lat": 39.7777546,
+  "lng": 26.1598716,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Geyikli Dalyan'da; günübirlik havuz ve beach.",
+  "web": null,
+  "instagram": "https://www.instagram.com/grapebeachrestaurant/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Grape%20Beach%20Restaurant%2C%20Dalyan%20K%C3%B6y%C3%BC%20yolu%20%C3%BCzeri%2C%20Cumhuriyet%20Cd.%20No%3A5%2C%2017602%20Ezine/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Dan64gORYvE/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "mavriya-geyikli",
+  "ad": "Mavriya",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık · taş odalar",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Hürriyet, Geyik Sokak No:1, 17610 Geyikli/Ezine/Çanakkale",
+  "lat": 39.784704,
+  "lng": 26.1589984,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Geyikli'de deniz ürünleri; taş odalarda konaklama da var.",
+  "web": null,
+  "instagram": "https://www.instagram.com/mavriya17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mavriya%2C%20H%C3%BCrriyet%2C%20Geyik%20Sokak%20No%3A1%2C%2017610%20Geyikli/Ezine/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbGynHeRUn_/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DYpmtJWuTjh/",
+    "baslik": "Instagram · @canakkalenenerede"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "sunset-beach-assos",
+  "ad": "Sunset Cafe Beach",
+  "kategori": "gezi",
+  "alt_kategori": "Beach",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe Sahil Yolu, Beyaz Yalılar Cd. No:52/1, 17860 Ahmetçe/Ayvacık/Çanakkale",
+  "lat": 39.5263617,
+  "lng": 26.4801299,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Assos'a 20 dakika, Ahmetçe'de gün boyu plaj.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sunsetbeachasos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sunset%20Cafe%20Beach%2C%20Ahmet%C3%A7e%20Sahil%20Yolu%2C%20Beyaz%20Yal%C4%B1lar%20Cd.%20No%3A52/1%2C%2017860%20Ahmet%C3%A7e/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/Da0A6Lqtd4q/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "burhan-ev-yemekleri",
+  "ad": "Burhan Ev Yemekleri",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ev yemekleri",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Cumhuriyet, Çanakkale Cd. No:35, 17610 Geyikli/Ezine/Çanakkale",
+  "lat": 39.8053875,
+  "lng": 26.204349,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Geyikli'de genç bir şefin lokantası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/burhan_ev_yemekleri_17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Burhan%20Ev%20Yemekleri%2C%20Cumhuriyet%2C%20%C3%87anakkale%20Cd.%20No%3A35%2C%2017610%20Geyikli/Ezine/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbC_TqKtMgQ/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "geyikli-sec-otel",
+  "ad": "Geyikli Seç Otel",
+  "kategori": "konaklama",
+  "alt_kategori": "Otel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Hakimiyet Cd. No:18 Dalyan, 17610 Ezine/Çanakkale",
+  "lat": 39.7789339,
+  "lng": 26.1623086,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Bozcaada manzaralı otel.",
+  "web": null,
+  "instagram": "https://www.instagram.com/geyiklisecotel/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Geyikli%20Se%C3%A7%20Otel%2C%20Hakimiyet%20Cd.%20No%3A18%20Dalyan%2C%2017610%20Ezine/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DZcat16tXqv/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "arada-beach-odunluk",
+  "ad": "Arada Beach",
+  "kategori": "gezi",
+  "alt_kategori": "Beach",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": null,
+  "lat": 39.782823,
+  "lng": 26.1576237,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Bozcaada feribot iskelesine 4 km, Odunluk sahili.",
+  "web": null,
+  "instagram": "https://www.instagram.com/aradabeach/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Arada%20Beach%2C%20G%C3%BCney%20/%20Kaz%20Da%C4%9Flar%C4%B1",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DY9xkULt5mV/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "hatice-dogal-ciftlik",
+  "ad": "Hatice'nin Doğal Çiftliği",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Çiftlik kahvaltısı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Seferşah, Ali Saim Kayaalp Blv., 17600 Ezine/Çanakkale",
+  "lat": 39.7896757,
+  "lng": 26.3415668,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ezine'de gerçek Ezine peyniriyle çiftlik sofrası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/haticenindogalciftligi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hatice%27nin%20Do%C4%9Fal%20%C3%87iftli%C4%9Fi%2C%20Sefer%C5%9Fah%2C%20Ali%20Saim%20Kayaalp%20Blv.%2C%2017600%20Ezine/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/Dae-i9gthGO/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "yukselogullari-ciftligi",
+  "ad": "Yükseloğulları Gurme Çiftliği",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı · çiftlik",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "P94H+G3, 17602 Bozeli/Ezine/Çanakkale",
+  "lat": 39.7071049,
+  "lng": 26.3767137,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ezine'de kahvaltısıyla bilinen çiftlik.",
+  "web": null,
+  "instagram": "https://www.instagram.com/yukselogullarigurmeciftligi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Y%C3%BCkselo%C4%9Fullar%C4%B1%20Gurme%20%C3%87iftli%C4%9Fi%2C%20P94H%2BG3%2C%2017602%20Bozeli/Ezine/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DZhz_LptEQs/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "annicka-gurme",
+  "ad": "Anniçka Gurme",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Yöresel ürün · reçel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": null,
+  "lat": 39.7918629,
+  "lng": 26.3403949,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ezine-Çanakkale yolunda; kendi reçelleri ve Ezine peyniri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/annickagurme/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Anni%C3%A7ka%20Gurme%2C%20G%C3%BCney%20/%20Kaz%20Da%C4%9Flar%C4%B1",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbfqzbItf-_/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "cezayirli-hasan-pasa-koskü",
+  "ad": "Cezayirli Gazi Hasan Paşa Köşkü",
+  "kategori": "kultur",
+  "alt_kategori": "Tarihi köşk",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": null,
+  "lat": 39.9217379,
+  "lng": 26.197803,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ezine Yeniköy Ovası'nda Osmanlı amirali Cezayirli Hasan Paşa'nın köşkü.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Cezayirli%20Gazi%20Hasan%20Pa%C5%9Fa%20K%C3%B6%C5%9Fk%C3%BC%2C%20G%C3%BCney%20/%20Kaz%20Da%C4%9Flar%C4%B1",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DZf55nCtfJA/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "camlica-selalesi-ezine",
+  "ad": "Çamlıca Şelalesi",
+  "kategori": "gezi",
+  "alt_kategori": "Şelale",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": null,
+  "lat": 39.85786,
+  "lng": 26.43431,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Ezine'de köy yollarından ulaşılan az bilinen şelale.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87aml%C4%B1ca%20%C5%9Eelalesi%2C%20G%C3%BCney%20/%20Kaz%20Da%C4%9Flar%C4%B1",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/Dc5yW0ktSGw/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "babadere-koy-camii",
+  "ad": "Babadere Köyü Camii",
+  "kategori": "kultur",
+  "alt_kategori": "Tarihi ahşap cami",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "J55R+82, 17862 Babadere/Ayvacık/Çanakkale",
+  "lat": 39.608368,
+  "lng": 26.190098,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1900'de yapılmış, ahşap işçiliğiyle dikkat çeken köy camii.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Babadere%20K%C3%B6y%C3%BC%20Camii%2C%20J55R%2B82%2C%2017862%20Babadere/Ayvac%C4%B1k/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DavG2SvNH6Y/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "dimari-bozcaada",
+  "ad": "Dimari",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Fırın · focaccia",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey, Çınar Çeşme Sk. No:5 A, 17680 Bozcaada/Çanakkale",
+  "lat": 39.8345056,
+  "lng": 26.0704749,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Focaccia sandviçleri ve ekmek çeşitleri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/dimari.bozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dimari%2C%20Alaybey%2C%20%C3%87%C4%B1nar%20%C3%87e%C5%9Fme%20Sk.%20No%3A5%20A%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Davf8F4IZ_Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "9-coffee-bozcaada",
+  "ad": "9okuz Coffee",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve · tiramisu",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet, Emniyet Sk., 17680 Bozcaada/Çanakkale",
+  "lat": 39.8346825,
+  "lng": 26.0693251,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İyi kahve ve vişneli damla sakızlı tiramisu.",
+  "web": null,
+  "instagram": "https://www.instagram.com/9.coffee_bozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=9okuz%20Coffee%2C%20Cumhuriyet%2C%20Emniyet%20Sk.%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Davf8F4IZ_Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DaVi2RsK_BX/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "iola-otel",
+  "ad": "Iola Otel",
+  "kategori": "konaklama",
+  "alt_kategori": "Otel",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet, Mezarlık Üstü Sokak No:71, 17680 Bozcaada/Çanakkale",
+  "lat": 39.8337998,
+  "lng": 26.0669384,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Merkezde temiz, ilgili bir otel.",
+  "web": null,
+  "instagram": "https://www.instagram.com/bozcaadaiolaotel/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Iola%20Otel%2C%20Cumhuriyet%2C%20Mezarl%C4%B1k%20%C3%9Cst%C3%BC%20Sokak%20No%3A71%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Davf8F4IZ_Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "no8-bozcaada",
+  "ad": "No8",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Burger",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet, Sakarya Sk. No:13, Bozcaada/Çanakkale",
+  "lat": 39.8352876,
+  "lng": 26.0697228,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Adanın favori burgeri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/no8.bozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=No8%2C%20Cumhuriyet%2C%20Sakarya%20Sk.%20No%3A13%2C%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Davf8F4IZ_Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "girift-opa",
+  "ad": "Girift Opa",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kokteyl · suşi",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet, Emniyet Sk., 17680 Bozcaada/Çanakkale",
+  "lat": 39.8346478,
+  "lng": 26.0693707,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kokteyl ve suşi.",
+  "web": null,
+  "instagram": "https://www.instagram.com/girift_opa.bozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Girift%20Opa%2C%20Cumhuriyet%2C%20Emniyet%20Sk.%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Davf8F4IZ_Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/p/DaVi2RsK_BX/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "vasilaki-bozcaada",
+  "ad": "Vasilaki",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Makarna · burger",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey, Çınar Çeşme Sk. No:13, 17680 Bozcaada/Çanakkale",
+  "lat": 39.83456,
+  "lng": 26.0717789,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Adanın fiyat-performans şampiyonu.",
+  "web": null,
+  "instagram": "https://www.instagram.com/vasilakibozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vasilaki%2C%20Alaybey%2C%20%C3%87%C4%B1nar%20%C3%87e%C5%9Fme%20Sk.%20No%3A13%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/Davf8F4IZ_Y/",
+    "baslik": "Instagram · @iparoneriyor (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "dort-mevsim-bozcaada",
+  "ad": "4 Mevsim Bozcaada",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kafe · makarna",
+  "bolge": "Bozcaada",
+  "adres": null,
+  "lat": 39.8329374,
+  "lng": 26.0679126,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Uygun fiyatlı mola; mantarlı makarnası öneriliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/dortmevsimkafe/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=4%20Mevsim%20Bozcaada%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbS6J8_N4Rp/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "nils-cafe-bozcaada",
+  "ad": "Nil's Cafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve · matcha",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet, Kutlu Aktaş Cd. No:10, 17680 Bozcaada/Çanakkale",
+  "lat": 39.8332017,
+  "lng": 26.0680557,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kahve, matcha ve el yapımı tatlılar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/nilsbozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Nil%27s%20Cafe%2C%20Cumhuriyet%2C%20Kutlu%20Akta%C5%9F%20Cd.%20No%3A10%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbbQx3gNBR8/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ida-bozcaada",
+  "ad": "İda Restaurant (Bozcaada)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Mantı · pide",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet, Çınarçarşı Cd. No:116, 17680 Bozcaada/Çanakkale",
+  "lat": 39.8333164,
+  "lng": 26.0681915,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ev yapımı mantı ve odun ateşinde pide.",
+  "web": null,
+  "instagram": "https://www.instagram.com/idabozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0da%20Restaurant%20%28Bozcaada%29%2C%20Cumhuriyet%2C%20%C3%87%C4%B1nar%C3%A7ar%C5%9F%C4%B1%20Cd.%20No%3A116%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbLT2BjNo9L/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DZkrA8it0o5/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "kayinti-bozcaada",
+  "ad": "Kayıntı Bozcaada",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bütçe dostu",
+  "bolge": "Bozcaada",
+  "adres": "Çınar, Çarşı Cd. No:78, 17680 Bozcaada/Çanakkale",
+  "lat": 39.8341791,
+  "lng": 26.0694077,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Bütçe dostu; Ayazma hariç koylara paket servis.",
+  "web": null,
+  "instagram": "https://www.instagram.com/kayintibozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kay%C4%B1nt%C4%B1%20Bozcaada%2C%20%C3%87%C4%B1nar%2C%20%C3%87ar%C5%9F%C4%B1%20Cd.%20No%3A78%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbF6dVhN2wo/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "aura-bozcaada",
+  "ad": "Aura Bozcaada",
+  "kategori": "konaklama",
+  "alt_kategori": "Otel",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey, Kumkuyu Kümeevleri No:23, 17680 Bozcaada/Çanakkale",
+  "lat": 39.8318215,
+  "lng": 26.0556784,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Zengin kahvaltılı butik otel.",
+  "web": null,
+  "instagram": "https://www.instagram.com/aurabozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Aura%20Bozcaada%2C%20Alaybey%2C%20Kumkuyu%20K%C3%BCmeevleri%20No%3A23%2C%2017680%20Bozcaada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbBjGxqNabg/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "ada-dondurmacisi",
+  "ad": "Ada Dondurmacısı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Dondurma",
+  "bolge": "Bozcaada",
+  "adres": null,
+  "lat": 39.8352364,
+  "lng": 26.070427,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Bozcaada günübirlik turunda önerilen dondurmacı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/adadondurmacisi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ada%20Dondurmac%C4%B1s%C4%B1%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DZkrA8it0o5/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "park-gunbatimi",
+  "ad": "Park Günbatımı Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Gün batımı · restoran",
+  "bolge": "Gökçeada",
+  "adres": null,
+  "lat": 40.2218953,
+  "lng": 25.9066986,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gökçeada'nın en etkileyici gün batımlarından birine karşı restoran.",
+  "web": null,
+  "instagram": "https://www.instagram.com/parkgunbatimirestaurant/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Park%20G%C3%BCnbat%C4%B1m%C4%B1%20Restaurant%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/DbdlOS3tvR8/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DbQ8NdMt8YI/",
+    "baslik": "Instagram · @canakkalekasifleri"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "daha-gokceada",
+  "ad": "Daha Local",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Meze · yerel",
+  "bolge": "Gökçeada",
+  "adres": "Çınarlı, Dutlu 2. Çıkmazı Sk. İç Kapı No:1, 17760 Gökçeada/Çanakkale",
+  "lat": 40.1927746,
+  "lng": 25.9040799,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ada mezeleri ve lokal lezzetler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/dahagokceada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Daha%20Local%2C%20%C3%87%C4%B1narl%C4%B1%2C%20Dutlu%202.%20%C3%87%C4%B1kmaz%C4%B1%20Sk.%20%C4%B0%C3%A7%20Kap%C4%B1%20No%3A1%2C%2017760%20G%C3%B6k%C3%A7eada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DbL19NxxRaz/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "paleo-simroz",
+  "ad": "Paleos İmroz",
+  "kategori": "konaklama",
+  "alt_kategori": "Rum evi · butik",
+  "bolge": "Gökçeada",
+  "adres": "Tepeköy İç Yolu No:277, 17760 Tepeköy/Gökçeada/Çanakkale",
+  "lat": 40.1913731,
+  "lng": 25.8327278,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Tepeköy'de eski bir Rum evinde konaklama.",
+  "web": null,
+  "instagram": "https://www.instagram.com/paleosimroz/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Paleos%20%C4%B0mroz%2C%20Tepek%C3%B6y%20%C4%B0%C3%A7%20Yolu%20No%3A277%2C%2017760%20Tepek%C3%B6y/G%C3%B6k%C3%A7eada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/p/DYm97lLOkvi/",
+    "baslik": "Instagram · @canakkalenenerede (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ },
+ {
+  "id": "wagon-concept",
+  "ad": "Wagon Concept Camping",
+  "kategori": "konaklama",
+  "alt_kategori": "Kamp · otel",
+  "bolge": "Gökçeada",
+  "adres": "Çınarlı, Anafartalar Cd. No:37, 17760 Gökçeada/Çanakkale",
+  "lat": 40.1899379,
+  "lng": 25.903617,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gökçeada önerilerinden.",
+  "web": null,
+  "instagram": "https://www.instagram.com/wagon_concept/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Wagon%20Concept%20Camping%2C%20%C3%87%C4%B1narl%C4%B1%2C%20Anafartalar%20Cd.%20No%3A37%2C%2017760%20G%C3%B6k%C3%A7eada/%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "url": "https://www.instagram.com/reel/Da3LCt_tu9v/",
+    "baslik": "Instagram · @canakkalekasifleri (reklam)"
+   }
+  ],
+  "kaynak_tipi": "instagram-yerel",
+  "durum": "yayinda",
+  "favori": false
+ }
+]

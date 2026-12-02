@@ -326,7 +326,7 @@ function openEditor(p) {
         <div><label>Durum</label><select name="durum"><option value="yayinda" ${p.durum !== 'taslak' ? 'selected' : ''}>Yayında</option><option value="taslak" ${p.durum === 'taslak' ? 'selected' : ''}>Taslak (yalnız ben)</option></select></div>
       </div>
       <div class="grid2">
-        <div><label>Kaynak</label><select name="kaynak_tipi">${[['instagram', '★ Benim kaydım (Instagram)'], ['tiktok', 'TikTok'], ['twitter', 'Twitter/X'], ['web', 'Web'], ['kisisel', 'Kendi önerim']].map(([v, t]) => `<option value="${v}" ${p.kaynak_tipi === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>
+        <div><label>Kaynak</label><select name="kaynak_tipi">${[['instagram', '★ Benim kaydım (Instagram)'], ['instagram-yerel', 'Yerel Instagram hesabı'], ['tiktok', 'TikTok'], ['twitter', 'Twitter/X'], ['web', 'Web'], ['kisisel', 'Kendi önerim']].map(([v, t]) => `<option value="${v}" ${p.kaynak_tipi === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>
         <div><label>Uyarı notu</label><input name="durum_notu" value="${esc(p.durum_notu || '')}" placeholder="ör. kışın kapalı"></div>
       </div>
       <button type="submit" class="primary">Kaydet</button>
