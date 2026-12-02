@@ -1,0 +1,889 @@
+[
+ {
+  "id": "inci-sen-lokantasi",
+  "ad": "İnci Şen Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Esnaf lokantası",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Dörtyol, Işıklar, Çanakkale Merkez",
+  "lat": 40.1431427,
+  "lng": 26.4838083,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Dörtyol'da ev yemeği yapan lokanta. Pastırmalı kuru fasulye salı ve perşembe günleri çıkıyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0nci%20%C5%9Een%20Lokantas%C4%B1%20D%C3%B6rtyol%2C%20I%C5%9F%C4%B1klar%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @atakanuslu",
+    "url": "https://www.instagram.com/p/DfowVQHo4AN/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "tabiat-ciftligi",
+  "ad": "Tabi-at Çiftliği",
+  "kategori": "gezi",
+  "alt_kategori": "At çiftliği / Doğa",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Sarıcaeli, Çanakkale Merkez",
+  "lat": 40.1211478,
+  "lng": 26.446005,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Şehre yakın at çiftliği; hafta sonu kaçamağı için önerilmiş.",
+  "web": null,
+  "instagram": "https://www.instagram.com/tabiatciftligi17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tabi-at%20%C3%87iftli%C4%9Fi%20Sar%C4%B1caeli%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @anneetasdemir",
+    "url": "https://www.instagram.com/p/DffOAt8gd9b/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sono-house",
+  "ad": "Sono House",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar / Canlı müzik",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kıyı AVM üst katı, Atatürk Cd. No:318, Barbaros",
+  "lat": 40.1235277,
+  "lng": 26.4091454,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Boğaz manzaralı kokteyl bar; canlı müzik ve DJ geceleri. Her gün 17.00–02.00 açık.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sonohousemusic/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sono%20House%20K%C4%B1y%C4%B1%20AVM%20%C3%BCst%20kat%C4%B1%2C%20Atat%C3%BCrk%20Cd.%20No%3A318%2C%20Barbaros",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalenenerede",
+    "url": "https://www.instagram.com/p/DeH2z9LRGaL/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "millassos",
+  "ad": "MillAssos",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Köy restoranı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Süleymanköy 64, Ayvacık",
+  "lat": 39.6488743,
+  "lng": 26.4459055,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kaz Dağları'nda eski değirmen restoranı; sonbaharda mantar yürüyüşü ve sofrası düzenliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/millassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=MillAssos%20S%C3%BCleymank%C3%B6y%2064%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @millassos",
+    "url": "https://www.instagram.com/p/De3no5LsWN8/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kangirli-koyu",
+  "ad": "Kangırlı Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Kangırlı, Lapseki",
+  "lat": 40.23069,
+  "lng": 26.577883,
+  "koordinat_kaynagi": "OSM node 2405898575 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Lapseki'nin sakin, yeşil köylerinden; doğa ve köy hayatı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kang%C4%B1rl%C4%B1%20K%C3%B6y%C3%BC%20Kang%C4%B1rl%C4%B1%2C%20Lapseki",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @medyabogaz",
+    "url": "https://www.instagram.com/p/DfAiv6HNRhr/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "hidirlar-kaplicasi",
+  "ad": "Hıdırlar Kaplıcası",
+  "kategori": "gezi",
+  "alt_kategori": "Kaplıca / Doğa",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Hıdırlar Köyü, Yenice",
+  "lat": 39.8455153,
+  "lng": 27.175521,
+  "koordinat_kaynagi": "OSM node 1484592168 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Sıcak suyun topraktan fokurdayarak çıktığı doğal kaynak.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=H%C4%B1d%C4%B1rlar%20Kapl%C4%B1cas%C4%B1%20H%C4%B1d%C4%B1rlar%20K%C3%B6y%C3%BC%2C%20Yenice",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalekasifleri",
+    "url": "https://www.instagram.com/p/De6e3jzNHKK/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "ayitdere-goleti",
+  "ad": "Ayıtdere Göleti",
+  "kategori": "gezi",
+  "alt_kategori": "Doğa / Kuş gözlemi",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Otlukdere, Biga",
+  "lat": 40.3461941,
+  "lng": 27.0649505,
+  "koordinat_kaynagi": "OSM relation 16854559",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Biga'da gölet; binlerce pelikanın konakladığı görüntülendi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ay%C4%B1tdere%20G%C3%B6leti%20Otlukdere%2C%20Biga",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @mavi_yesil_rota17",
+    "url": "https://www.instagram.com/p/Dd_f6G9Ng69/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "hidrolik-cafe",
+  "ad": "Hidrolik Cafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı (çocuklu)",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Troya Cd. No:116/1, Barbaros",
+  "lat": 40.141019,
+  "lng": 26.415778,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çocukların kumandalı iş makineleriyle oynadığı kafe; tatlı ve kahve var.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hidrolik%20Cafe%20Troya%20Cd.%20No%3A116/1%2C%20Barbaros",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @ozzinle",
+    "url": "https://www.instagram.com/p/De4SkvmtiEP/"
+   },
+   {
+    "baslik": "Instagram · @_sudemutlu",
+    "url": "https://www.instagram.com/p/Dd1GGNTCf7A/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "yuvalar-koyu",
+  "ad": "Yuvalar Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Yuvalar, Çan",
+  "lat": 40.0542091,
+  "lng": 27.0806151,
+  "koordinat_kaynagi": "OSM node 2423205573 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Çan'a 4 km; ortasından dere geçen yemyeşil köy.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yuvalar%20K%C3%B6y%C3%BC%20Yuvalar%2C%20%C3%87an",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @byserkanmedya",
+    "url": "https://www.instagram.com/p/DezndRvMSpS/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "ahmetce-koyu",
+  "ad": "Ahmetçe",
+  "kategori": "gezi",
+  "alt_kategori": "Köy / Sahil",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe, Ayvacık",
+  "lat": 39.5486925,
+  "lng": 26.4937589,
+  "koordinat_kaynagi": "Google Maps (köy)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kuzey Ege sahilinde görülmesi önerilen köylerden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ahmet%C3%A7e%20Ahmet%C3%A7e%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @seyahatmekigi",
+    "url": "https://www.instagram.com/p/DeKKaEusieh/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "bezirganlar-koyu",
+  "ad": "Bezirganlar Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Bezirganlar, Biga",
+  "lat": 40.1754004,
+  "lng": 26.9896204,
+  "koordinat_kaynagi": "OSM node 2299167797 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Biga'nın köylerinden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bezirganlar%20K%C3%B6y%C3%BC%20Bezirganlar%2C%20Biga",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @muhammetle.koylere",
+    "url": "https://www.instagram.com/p/DeSRTTcxdta/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "akhilleus-tumulusu",
+  "ad": "Akhilleus Tümülüsü",
+  "kategori": "kultur",
+  "alt_kategori": "Antik / Mitoloji",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeniköy, Ezine",
+  "lat": 39.9171327,
+  "lng": 26.1590635,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Akhilleus'un mezarı olduğuna inanılan höyük; ulaşımı biraz zahmetli.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Akhilleus%20T%C3%BCm%C3%BCl%C3%BCs%C3%BC%20Yenik%C3%B6y%2C%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @melisayddz",
+    "url": "https://www.instagram.com/p/Dcir24hoJy5/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kestanbol-kaplicasi",
+  "ad": "Kestanbol Kaplıcaları",
+  "kategori": "gezi",
+  "alt_kategori": "Kaplıca",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ezine",
+  "lat": 39.7429456,
+  "lng": 26.1893115,
+  "koordinat_kaynagi": "OSM way 1102293683",
+  "koordinat_guven": "yuksek",
+  "aciklama": "'Ölü dirilten su' efsanesiyle bilinen kaplıca.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kestanbol%20Kapl%C4%B1calar%C4%B1%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @melisayddz",
+    "url": "https://www.instagram.com/p/DcbJnYmIJuC/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "cape-assos",
+  "ad": "Cape Assos",
+  "kategori": "konaklama",
+  "alt_kategori": "Butik otel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kayalar 2 Sk. No:10, Ayvacık",
+  "lat": 39.5417283,
+  "lng": 26.452304,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Temiz, güler yüzlü daireler; kahvaltı daireye geliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/capeassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Cape%20Assos%20Kayalar%202%20Sk.%20No%3A10%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "zena-beach",
+  "ad": "Zena Beach & Bungalows",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj / Beach",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe sahil yolu, Beyaz Yalılar Cd. No:56, Ayvacık",
+  "lat": 39.5260719,
+  "lng": 26.4792108,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İskeleli plaj; giriş ücreti yok, harcama limiti var.",
+  "web": null,
+  "instagram": "https://www.instagram.com/zenabeachbungalows/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Zena%20Beach%20%26%20Bungalows%20Ahmet%C3%A7e%20sahil%20yolu%2C%20Beyaz%20Yal%C4%B1lar%20Cd.%20No%3A56%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sevketiye-koyu",
+  "ad": "Şevketiye Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Şevketiye, Lapseki",
+  "lat": 40.396057,
+  "lng": 26.87133,
+  "koordinat_kaynagi": "OSM node 2299168417 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Lapseki'nin köylerinden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eevketiye%20K%C3%B6y%C3%BC%20%C5%9Eevketiye%2C%20Lapseki",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @muhammetle.koylere",
+    "url": "https://www.instagram.com/p/Dd1xQd1MCkl/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "assos-bohemian",
+  "ad": "Assos Bohemian Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza / Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behram köyiçi No:66, Ayvacık",
+  "lat": 39.4929222,
+  "lng": 26.3360801,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Hamuru ve malzemesiyle övülen pizzalar; saganaki pizza öne çıkıyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/assosbohemian_restaurant/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Bohemian%20Restaurant%20Behram%20k%C3%B6yi%C3%A7i%20No%3A66%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "biber-evi-assos",
+  "ad": "Biber Evi",
+  "kategori": "konaklama",
+  "alt_kategori": "Tarihi butik otel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behram Köyü İçi No:241, Ayvacık",
+  "lat": 39.4927231,
+  "lng": 26.3350988,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Şair Ümit Yaşar Oğuzcan'ın eski evi; konaklamasan bile görmeye değer.",
+  "web": null,
+  "instagram": "https://www.instagram.com/biberevi_assos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Biber%20Evi%20Behram%20K%C3%B6y%C3%BC%20%C4%B0%C3%A7i%20No%3A241%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "limonata-otel",
+  "ad": "Limonata Otel & Restoran",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meze",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Büyükhüsün altı, Sazak mevkii No:17 (Kadırga yanı)",
+  "lat": 39.4996461,
+  "lng": 26.3958995,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kadırga yanında sakin otel; restoranı bölge mutfağı, deniz ürünleri ve mezeleriyle övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/limonataotel/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Limonata%20Otel%20%26%20Restoran%20B%C3%BCy%C3%BCkh%C3%BCs%C3%BCn%20alt%C4%B1%2C%20Sazak%20mevkii%20No%3A17%20%28Kad%C4%B1rga%20yan%C4%B1%29",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sokakagzi",
+  "ad": "Sokakağzı",
+  "kategori": "gezi",
+  "alt_kategori": "Köy / Koy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sokakağzı, Ayvacık",
+  "lat": 39.4716983,
+  "lng": 26.2009284,
+  "koordinat_kaynagi": "Google Maps (köy)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kuzey Ege lezzet rotasının ilk duraklarından; koy ve plaj.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sokaka%C4%9Fz%C4%B1%20Sokaka%C4%9Fz%C4%B1%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sivrice-koyu",
+  "ad": "Sivrice Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Koy / Deniz",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sivrice, Bektaş, Ayvacık",
+  "lat": 39.4663763,
+  "lng": 26.2354444,
+  "koordinat_kaynagi": "Google Maps (yer kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Berrak denizli koy; Kuzey Ege rotasında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sivrice%20Koyu%20Sivrice%2C%20Bekta%C5%9F%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   },
+   {
+    "baslik": "Instagram · @ebruaykutozturk",
+    "url": "https://www.instagram.com/p/C7ygfwtoVau/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "korubasi-koyu",
+  "ad": "Korubaşı",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Korubaşı, Ayvacık",
+  "lat": 39.515263,
+  "lng": 26.261667,
+  "koordinat_kaynagi": "OSM node 2395154001 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kuzey Ege rotasındaki köylerden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Koruba%C5%9F%C4%B1%20Koruba%C5%9F%C4%B1%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "eylul-muze",
+  "ad": "Eylül Otomobil ve Traktör Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Özel müze",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sahil Kent Sitesi No:1, Geyikli, Ezine",
+  "lat": 39.8196378,
+  "lng": 26.1667192,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yaklaşık 100 yıllık klasik otomobil ve traktör koleksiyonu; ailece gezilir.",
+  "web": null,
+  "instagram": "https://www.instagram.com/eylulmuze/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Eyl%C3%BCl%20Otomobil%20ve%20Trakt%C3%B6r%20M%C3%BCzesi%20Sahil%20Kent%20Sitesi%20No%3A1%2C%20Geyikli%2C%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @diloserce",
+    "url": "https://www.instagram.com/p/DaLVfqqO95u/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "flu-cocktail-bar",
+  "ad": "Flu Cocktail Bar",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "İskele mevkii, Behramkale Köy Yolu No:40/A",
+  "lat": 39.4863952,
+  "lng": 26.3403081,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Assos iskelesinde kokteyl bar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/flucocktailbar/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Flu%20Cocktail%20Bar%20%C4%B0skele%20mevkii%2C%20Behramkale%20K%C3%B6y%20Yolu%20No%3A40/A",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @senaatmaca_",
+    "url": "https://www.instagram.com/p/DaoD2rNMpwA/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "ada-tiny-house",
+  "ad": "Ada Tiny House Hotel",
+  "kategori": "konaklama",
+  "alt_kategori": "Tiny house / Plaj",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Küçükkuyu–Assos sahil yolu girişi 720. m",
+  "lat": 39.5403553,
+  "lng": 26.5796789,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Denize sıfır tiny house'lar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/adatinybeach/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ada%20Tiny%20House%20Hotel%20K%C3%BC%C3%A7%C3%BCkkuyu%E2%80%93Assos%20sahil%20yolu%20giri%C5%9Fi%20720.%20m",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @adatinybeach",
+    "url": "https://www.instagram.com/p/Dafg9A6NM5G/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "asmadan-winery",
+  "ad": "Asmadan Bağcılık ve Şarapçılık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap evi / Restoran",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "İsmetpaşa, Topçular Sk. No:42/B, Eceabat",
+  "lat": 40.177837,
+  "lng": 26.3538218,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadanın kendi bağlarından şarap; lazanya ve pizza deneyin, seramik de satıyorlar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/asmadan_winery/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Asmadan%20Ba%C4%9Fc%C4%B1l%C4%B1k%20ve%20%C5%9Earap%C3%A7%C4%B1l%C4%B1k%20%C4%B0smetpa%C5%9Fa%2C%20Top%C3%A7ular%20Sk.%20No%3A42/B%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @rotamdakesfet",
+    "url": "https://www.instagram.com/p/DZrrSukI15T/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "duzenli-borek",
+  "ad": "Düzenli Börek Evi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı / Börek",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Plaj Cd. No:17, Barbaros",
+  "lat": 40.1408545,
+  "lng": 26.4020404,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "60 yıllık börekçi; kıymalı börek efsane deniyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/duzenliborekevi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCzenli%20B%C3%B6rek%20Evi%20Plaj%20Cd.%20No%3A17%2C%20Barbaros",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "dogan-pastanesi",
+  "ad": "Doğan Pastanesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Dondurma / Pastane",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kayserili Ahmet Paşa Cd., feribot iskelesi karşısı",
+  "lat": 40.1514688,
+  "lng": 26.4044472,
+  "koordinat_kaynagi": "OSM node 5868488673",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Feribot iskelesi karşısında dondurmacı; amberli ve portakallı önerilmiş.",
+  "web": null,
+  "instagram": "https://www.instagram.com/pastanedogan/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Do%C4%9Fan%20Pastanesi%20Kayserili%20Ahmet%20Pa%C5%9Fa%20Cd.%2C%20feribot%20iskelesi%20kar%C5%9F%C4%B1s%C4%B1",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "incelik-et-meze",
+  "ad": "İncelik Et ve Meze Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Meyhane",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Fetvane Sk. No:13, Kemalpaşa",
+  "lat": 40.1492499,
+  "lng": 26.4014809,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Merkezde keyifli meyhane.",
+  "web": null,
+  "instagram": "https://www.instagram.com/inceliketvemeze/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0ncelik%20Et%20ve%20Meze%20Lokantas%C4%B1%20Fetvane%20Sk.%20No%3A13%2C%20Kemalpa%C5%9Fa",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kabatepe-plaji",
+  "ad": "Kabatepe Plajı",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kocadere, Eceabat",
+  "lat": 40.1960304,
+  "lng": 26.271441,
+  "koordinat_kaynagi": "Google Maps (yer kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadada denize girmek için önerilen sakin plaj; yanınıza şemsiye ve su alın.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kabatepe%20Plaj%C4%B1%20Kocadere%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kepez-sahil",
+  "ad": "Kepez Sahili",
+  "kategori": "gezi",
+  "alt_kategori": "Sahil yürüyüşü",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kepez",
+  "lat": 40.1108379,
+  "lng": 26.4018021,
+  "koordinat_kaynagi": "Google Maps (Kepez Sahili Parkı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kısa sahil yürüyüşü için güzel bir başlangıç noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kepez%20Sahili%20Kepez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "serenay-camping",
+  "ad": "Serenay Camping Bungalow & Restaurant",
+  "kategori": "konaklama",
+  "alt_kategori": "Kamp / Bungalov",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe altı Yalı mevkii No:107, Ayvacık",
+  "lat": 39.5299422,
+  "lng": 26.5150904,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Assos sahilinde kamp ve bungalov; restoranı var.",
+  "web": null,
+  "instagram": "https://www.instagram.com/serenaycampingbungalow2024/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Serenay%20Camping%20Bungalow%20%26%20Restaurant%20Ahmet%C3%A7e%20alt%C4%B1%20Yal%C4%B1%20mevkii%20No%3A107%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalegunlugu",
+    "url": "https://www.instagram.com/p/C9H2w80IrOy/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "alis-farm",
+  "ad": "Assos Alis Farm Hotel",
+  "kategori": "konaklama",
+  "alt_kategori": "Çiftlik oteli (çocuklu)",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Balabanlı, Sarnıç altı mevkii No:56, Ayvacık",
+  "lat": 39.4791076,
+  "lng": 26.2349851,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çocuk dostu çiftlik oteli; Sivrice koyuna 5 dakika.",
+  "web": null,
+  "instagram": "https://www.instagram.com/alisfarmhotelofficial/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Alis%20Farm%20Hotel%20Balabanl%C4%B1%2C%20Sarn%C4%B1%C3%A7%20alt%C4%B1%20mevkii%20No%3A56%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @ebruaykutozturk",
+    "url": "https://www.instagram.com/p/C7ygfwtoVau/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kocakoy",
+  "ad": "Kocaköy",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kocaköy, Ayvacık",
+  "lat": 39.5024769,
+  "lng": 26.1345452,
+  "koordinat_kaynagi": "OSM node 2395153999 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Yeşil meralar arasında sakin taş köy; Rind Kocaköy taş evinde konaklanabiliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/rindkocakoy/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kocak%C3%B6y%20Kocak%C3%B6y%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @calmandearthy",
+    "url": "https://www.instagram.com/p/CoCDTKoDfDL/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "gulet-tiny-house",
+  "ad": "Gulet Tiny House Hotel",
+  "kategori": "konaklama",
+  "alt_kategori": "Tiny house / Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeşilyurt Köyü İskelesi, Assos Yolu 800. m",
+  "lat": 39.5406645,
+  "lng": 26.5799298,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Denize sıfır tiny house otel; restoranı konaklamadan da açık, mezeleri övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/gulettinyhousehotel/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gulet%20Tiny%20House%20Hotel%20Ye%C5%9Filyurt%20K%C3%B6y%C3%BC%20%C4%B0skelesi%2C%20Assos%20Yolu%20800.%20m",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @ozlemkesifte",
+    "url": "https://www.instagram.com/p/CfuEMoyKnpo/"
+   },
+   {
+    "baslik": "Instagram · @ozlemkesifte",
+    "url": "https://www.instagram.com/p/CcyPeRkKL_8/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ }
+]

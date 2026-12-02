@@ -1,0 +1,4342 @@
+[
+ {
+  "id": "kordon",
+  "ad": "Kordon (Kordonboyu)",
+  "kategori": "gezi",
+  "alt_kategori": "Sahil yürüyüşü",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kordonboyu, Kemalpaşa / Cevatpaşa, Çanakkale Merkez",
+  "lat": 40.1509,
+  "lng": 26.4038,
+  "koordinat_kaynagi": "OSM: Saat Kulesi (node 1556176710) ile Truva Atı (node 3153627490) arasındaki sahil hattının orta noktası",
+  "koordinat_guven": "orta",
+  "aciklama": "Boğaz ve Gelibolu manzarasına karşı uzanan sahil yolu; kafeler, çay bahçeleri ve midyecilerle şehrin buluşma noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kordonboyu%20%C3%87anakkale",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   },
+   {
+    "baslik": "İndigo Dergisi – Çanakkale gezi rehberi",
+    "url": "https://indigodergisi.com/2017/12/canakkale-gezi-rehberi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "saat-kulesi",
+  "ad": "Çanakkale Saat Kulesi",
+  "kategori": "kultur",
+  "alt_kategori": "Tarihi yapı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "İskele Meydanı, Kemalpaşa, Çanakkale Merkez",
+  "lat": 40.149664,
+  "lng": 26.402064,
+  "koordinat_kaynagi": "OSM node 1556176710",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İskele meydanındaki beş katlı Osmanlı dönemi saat kulesi (1896/1897 – kaynaklar farklı yıl veriyor); şehrin simgesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87anakkale%20Saat%20Kulesi%2C%20%C4%B0skele%20Meydan%C4%B1%2C%20Kemalpa%C5%9Fa%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalehikaye",
+    "url": "https://www.instagram.com/p/De16dmNNMzy/"
+   },
+   {
+    "baslik": "Lonely Planet – Çanakkale attractions",
+    "url": "https://www.lonelyplanet.com/turkey/aegean-coast/canakkale/attractions"
+   },
+   {
+    "baslik": "İndigo Dergisi – Çanakkale gezi rehberi",
+    "url": "https://indigodergisi.com/2017/12/canakkale-gezi-rehberi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "aynali-carsi",
+  "ad": "Aynalı Çarşı",
+  "kategori": "kultur",
+  "alt_kategori": "Tarihi çarşı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Çarşı Caddesi, Kemalpaşa, Çanakkale Merkez",
+  "lat": 40.1463165,
+  "lng": 26.4037248,
+  "koordinat_kaynagi": "OSM way 997228738 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1890'da yapılan, savaşta hasar görüp 1967'de onarılan küçük tarihi çarşı; hediyelik eşya için uğranır.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Aynal%C4%B1%20%C3%87ar%C5%9F%C4%B1%2C%20%C3%87ar%C5%9F%C4%B1%20Caddesi%2C%20Kemalpa%C5%9Fa%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   },
+   {
+    "baslik": "Lonely Planet – Çanakkale restaurants",
+    "url": "https://www.lonelyplanet.com/turkey/aegean-coast/canakkale/restaurants"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "truva-ati-kordon",
+  "ad": "Truva Atı (Kordon)",
+  "kategori": "gezi",
+  "alt_kategori": "Simge / Fotoğraf noktası",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kordon, Cevatpaşa, Çanakkale Merkez",
+  "lat": 40.152099,
+  "lng": 26.405484,
+  "koordinat_kaynagi": "OSM node 3153627490",
+  "koordinat_guven": "yuksek",
+  "aciklama": "'Troy' filminde kullanılan dev tahta at; Kordon'un en çok fotoğraflanan noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Truva%20At%C4%B1%20%28Kordon%29%2C%20Kordon%2C%20Cevatpa%C5%9Fa%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   },
+   {
+    "baslik": "İndigo Dergisi – Çanakkale gezi rehberi",
+    "url": "https://indigodergisi.com/2017/12/canakkale-gezi-rehberi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "canakkale-deniz-muzesi",
+  "ad": "Çanakkale Deniz Müzesi (Çimenlik Kalesi)",
+  "kategori": "muze",
+  "alt_kategori": "Askeri müze",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Çimenlik Kalesi, Kemalpaşa, Çanakkale Merkez",
+  "lat": 40.147913,
+  "lng": 26.399233,
+  "koordinat_kaynagi": "OSM way 330206322",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Fatih döneminden kalma Çimenlik Kalesi içinde; Nusret mayın gemisinin replikası ve Çanakkale Savaşları sergileri. Pazartesi kapalı (kaynağa göre).",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87anakkale%20Deniz%20M%C3%BCzesi%20%28%C3%87imenlik%20Kalesi%29%2C%20%C3%87imenlik%20Kalesi%2C%20Kemalpa%C5%9Fa%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "DHA – Çanakkale Deniz Müzesi ziyaretçilerini tarihi yolculuğa çıkarıyor",
+    "url": "https://www.dha.com.tr/foto-galeri/canakkale-deniz-muzesi-ziyaretcilerini-tarihi-yolculuga-cikariyor-2612525"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "canakkale-kent-muzesi",
+  "ad": "Çanakkale Kent Müzesi ve Arşivi",
+  "kategori": "muze",
+  "alt_kategori": "Kent müzesi",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa Mahallesi, Çanakkale Merkez",
+  "lat": 40.148547,
+  "lng": 26.400813,
+  "koordinat_kaynagi": "Wikidata Q127386167 (P625)",
+  "koordinat_guven": "orta",
+  "aciklama": "Belediyenin işlettiği, şehrin yakın tarihini anlatan ücretsiz müze; Pazartesi hariç 09:00–18:00 (kaynağa göre).",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87anakkale%20Kent%20M%C3%BCzesi%20ve%20Ar%C5%9Fivi%2C%20Kemalpa%C5%9Fa%20Mahallesi%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Lonely Planet – Kent Müzesi",
+    "url": "https://www.lonelyplanet.com/turkey/aegean-coast/canakkale/attractions/kent-muezesi/a/poi-sig/1492867/360870"
+   },
+   {
+    "baslik": "Küre Ansiklopedi – Çanakkale Kent Müzesi ve Arşivi",
+    "url": "https://kureansiklopedi.com/tr/detay/canakkale-kent-muzesi-ve-arsivi-0360e"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "seramik-muzesi",
+  "ad": "Çanakkale Seramik Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Seramik",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevatpaşa Mah., Kaya Sk. 33-35, Çanakkale Merkez",
+  "lat": 40.157003,
+  "lng": 26.41241,
+  "koordinat_kaynagi": "OSM way 996845047",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Eski bir hamam binasında Çanakkale seramiklerini sergileyen ücretsiz müze; seramik atölyesi de var.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87anakkale%20Seramik%20M%C3%BCzesi%2C%20Cevatpa%C5%9Fa%20Mah.%2C%20Kaya%20Sk.%2033-35%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "yalova-restaurant",
+  "ad": "Yalova Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa Mah., Gümrük Sk. No:7, Çanakkale Merkez",
+  "lat": 40.149402,
+  "lng": 26.400266,
+  "koordinat_kaynagi": "OSM node 6506623986",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1940'tan beri Kordon'da hizmet veren iki katlı balık restoranı; mezeleri, midye pilakisi ve günlük balığıyla bilinir.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yalova%20Restaurant%2C%20Kemalpa%C5%9Fa%20Mah.%2C%20G%C3%BCmr%C3%BCk%20Sk.%20No%3A7%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   },
+   {
+    "baslik": "Lonely Planet – Çanakkale restaurants",
+    "url": "https://www.lonelyplanet.com/turkey/aegean-coast/canakkale/restaurants"
+   },
+   {
+    "baslik": "Hürriyet Kelebek – Mezesi, balığı, bir de manzarası",
+    "url": "https://www.hurriyet.com.tr/kelebek/lezzetli-hayat/mezesi-baligi-bir-de-manzarasi-42104927"
+   }
+  ],
+  "fiyat": "₺₺₺",
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "sardalye",
+  "ad": "Sardalye",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Sokak lezzeti",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa Mah., Çanakkale Merkez (Aynalı Çarşı köşesi)",
+  "lat": 40.147388,
+  "lng": 26.403007,
+  "koordinat_kaynagi": "OSM node 5222641921",
+  "koordinat_guven": "orta",
+  "aciklama": "Aynalı Çarşı köşesinde salaş balıkçı; sardalya ekmek, midye tava, kalamar ve turşular.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sardalye%2C%20Kemalpa%C5%9Fa%20Mah.%2C%20%C3%87anakkale%20Merkez%20%28Aynal%C4%B1%20%C3%87ar%C5%9F%C4%B1%20k%C3%B6%C5%9Fesi%29",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   },
+   {
+    "baslik": "Lonely Planet – Çanakkale restaurants",
+    "url": "https://www.lonelyplanet.com/turkey/aegean-coast/canakkale/restaurants"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kaynaklarda iki farklı adres geçiyor (Küçük Hamam Sk. No:24/B ve Hamdibey Sk. No:45); sardalye.com.tr Aralık 2026'da çözümlenemedi.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "midye-bar",
+  "ad": "Midye Bar",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Midye",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Cevatpaşa Mah., Kayserili Ahmet Paşa Cd. No:27/2, Çanakkale Merkez",
+  "lat": 40.1527098,
+  "lng": 26.4067491,
+  "koordinat_kaynagi": "Nominatim: Kayserili Ahmet Paşa Caddesi (OSM way 749454821) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Midye dolma odaklı küçük bir dükkân.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Midye%20Bar%2C%20Cevatpa%C5%9Fa%20Mah.%2C%20Kayserili%20Ahmet%20Pa%C5%9Fa%20Cd.%20No%3A27/2%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   },
+   {
+    "baslik": "Lonely Planet – Çanakkale nightlife",
+    "url": "https://www.lonelyplanet.com/turkey/aegean-coast/canakkale/nightlife"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "midye-kapani",
+  "ad": "Midye Kapanı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Midye",
+  "bolge": "Çanakkale Merkez",
+  "adres": "İsmetpaşa Mah., Astsubay Şerafettin Şengören Cd. No:42/1F, Çanakkale Merkez",
+  "lat": 40.1480726,
+  "lng": 26.4454291,
+  "koordinat_kaynagi": "Nominatim: Astsubay Şerafettin Şengören Caddesi (OSM way 695596192) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Klasik midye dolmanın yanında soslu midye ve 'seafood boil' sunuyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Midye%20Kapan%C4%B1%2C%20%C4%B0smetpa%C5%9Fa%20Mah.%2C%20Astsubay%20%C5%9Eerafettin%20%C5%9Eeng%C3%B6ren%20Cd.%20No%3A42/1F%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "1986-balikevi",
+  "ad": "1986 Balıkevi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros Mah., Sarıçay Cd. No:67, Çanakkale Merkez",
+  "lat": 40.1425292,
+  "lng": 26.406183,
+  "koordinat_kaynagi": "Nominatim: Sarıçay Caddesi (OSM way 148279063) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Midye tava, ekmek arası midye, balık çorbası ve sardalya için önerilen balıkçı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=1986%20Bal%C4%B1kevi%2C%20Barbaros%20Mah.%2C%20Sar%C4%B1%C3%A7ay%20Cd.%20No%3A67%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "feray-abla-balik-kokorec",
+  "ad": "Feray Abla Balık Kokoreç",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Sokak lezzeti",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Barbaros Mah., Sarıçay Cd., Osnabrück Parkı, Çanakkale Merkez",
+  "lat": 40.1431956,
+  "lng": 26.4025027,
+  "koordinat_kaynagi": "Nominatim: Osnabrück Parkı (OSM way 303002620) – park düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Park içinde balık ekmek, midye dolma ve kokoreç tezgâhı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Feray%20Abla%20Bal%C4%B1k%20Kokore%C3%A7%2C%20Barbaros%20Mah.%2C%20Sar%C4%B1%C3%A7ay%20Cd.%2C%20Osnabr%C3%BCck%20Park%C4%B1%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "babalik-tekin-peynir-helvasi",
+  "ad": "Babalık Tekin Peynir Helvacısı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa Mah., Yalı Cd. No:53, Çanakkale Merkez",
+  "lat": 40.1492444,
+  "lng": 26.4005736,
+  "koordinat_kaynagi": "Nominatim: Yalı Caddesi (OSM way 330206359) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Çanakkale'nin meşhur fırın peynir helvasını yapan köklü dükkân; dondurmalı versiyonu da var.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Babal%C4%B1k%20Tekin%20Peynir%20Helvac%C4%B1s%C4%B1%2C%20Kemalpa%C5%9Fa%20Mah.%2C%20Yal%C4%B1%20Cd.%20No%3A53%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   },
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kapı numarası kaynaklarda farklı (No:47 / No:53).",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "kadir-yasar-helvacisi",
+  "ad": "Kadir Yaşar Çanakkale Helvacısı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Namık Kemal Mah., Arap İbrahim Paşa Cd., Çanakkale Merkez",
+  "lat": 40.1445574,
+  "lng": 26.4054401,
+  "koordinat_kaynagi": "Nominatim: Arap İbrahim Paşa Caddesi (OSM way 148279038) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Peynir helvasıyla tanınan eski helvacı; klasik ve fırınlanmış helva sunuyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kadir%20Ya%C5%9Far%20%C3%87anakkale%20Helvac%C4%B1s%C4%B1%2C%20Nam%C4%B1k%20Kemal%20Mah.%2C%20Arap%20%C4%B0brahim%20Pa%C5%9Fa%20Cd.%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kapı numarası kaynaklarda farklı (No:24 / No:30).",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "husmenoglu-peynir-helvasi",
+  "ad": "Hüsmenoğlu Peynir Helvası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kemalpaşa Mah., Matbaa Sk. No:2, Çanakkale Merkez",
+  "lat": 40.1492446,
+  "lng": 26.4009609,
+  "koordinat_kaynagi": "Nominatim: Matbaa Sokak (OSM way 123063793) – sokak düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "1912'den beri peynir helvası yapan aile işletmesi (kaynağa göre).",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=H%C3%BCsmeno%C4%9Flu%20Peynir%20Helvas%C4%B1%2C%20Kemalpa%C5%9Fa%20Mah.%2C%20Matbaa%20Sk.%20No%3A2%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kaynakta verilen husmenoglu.com alan adı Aralık 2026'da çözümlenemedi; dükkânın açık olduğunu teyit edin.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "samanyolu-peynir-helvasi",
+  "ad": "Samanyolu Peynir Helvası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Saat Kulesi Meydanı, Kemalpaşa, Çanakkale Merkez",
+  "lat": 40.149664,
+  "lng": 26.402064,
+  "koordinat_kaynagi": "OSM node 1556176710 (Saat Kulesi) – meydan düzeyi, dükkânın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Saat Kulesi meydanında peynir helvası durağı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Samanyolu%20Peynir%20Helvas%C4%B1%2C%20Saat%20Kulesi%20Meydan%C4%B1%2C%20Kemalpa%C5%9Fa%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "canakkale-sehitler-abidesi",
+  "ad": "Çanakkale Şehitler Abidesi",
+  "kategori": "kultur",
+  "alt_kategori": "Şehitlik / Anıt",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Hisarlık Tepe, Seddülbahir, Eceabat",
+  "lat": 40.049815,
+  "lng": 26.218373,
+  "koordinat_kaynagi": "OSM way 174849788",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadanın güney ucunda, dört ayaklı dev anıt ve şehitlik; Tarihi Alan'ın en çok ziyaret edilen noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87anakkale%20%C5%9Eehitler%20Abidesi%2C%20Hisarl%C4%B1k%20Tepe%2C%20Sedd%C3%BClbahir%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Çanakkale Savaşları Gelibolu Tarihi Alan Başkanlığı",
+    "url": "https://www.canakkaletarihialan.gov.tr/tr"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "57-alay-sehitligi",
+  "ad": "57. Alay Şehitliği",
+  "kategori": "kultur",
+  "alt_kategori": "Şehitlik / Anıt",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kabatepe–Conkbayırı yolu, Büyükanafarta, Eceabat",
+  "lat": 40.2396,
+  "lng": 26.2923,
+  "koordinat_kaynagi": "Nominatim: '57. Alay Şehitliği Otoparkı 1-2' (OSM way 676792583 / 255338239) – anıt alanının otoparkı",
+  "koordinat_guven": "orta",
+  "aciklama": "25 Nisan 1915'te ilk karşı koyan alaylardan 57. Alay anısına yapılan sembolik şehitlik; şadırvan, namazgâh ve anıt.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=57.%20Alay%20%C5%9Eehitli%C4%9Fi%2C%20Kabatepe%E2%80%93Conkbay%C4%B1r%C4%B1%20yolu%2C%20B%C3%BCy%C3%BCkanafarta%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Habertürk – Gelibolu Yarımadası gezilecek yerler",
+    "url": "https://www.haberturk.com/gelibolu-gezi-rehberi-canakkale-destaninin-merkezi-gelibolu-yarimadasi-gezilecek-yerler-listesi-hts-1946331"
+   },
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Çanakkale Savaşları Gelibolu Tarihi Alan Başkanlığı",
+    "url": "https://www.canakkaletarihialan.gov.tr/tr"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "conkbayiri",
+  "ad": "Conkbayırı (Chunuk Bair) Anıtları",
+  "kategori": "kultur",
+  "alt_kategori": "Şehitlik / Anıt",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Conkbayırı, Eceabat",
+  "lat": 40.252054,
+  "lng": 26.308517,
+  "koordinat_kaynagi": "OSM way 1101592587 (Chunuk Bair Yeni Zelanda Anıtı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadanın stratejik sırtı; Atatürk heykeli, Yeni Zelanda Anıtı, siperler ve Anafartalar manzarası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Conkbay%C4%B1r%C4%B1%20%28Chunuk%20Bair%29%20An%C4%B1tlar%C4%B1%2C%20Conkbay%C4%B1r%C4%B1%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "anzak-koyu",
+  "ad": "Anzak Koyu (Arıburnu)",
+  "kategori": "kultur",
+  "alt_kategori": "Şehitlik / Anıt",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Arıburnu, Eceabat",
+  "lat": 40.236051,
+  "lng": 26.276659,
+  "koordinat_kaynagi": "OSM way 945416041",
+  "koordinat_guven": "yuksek",
+  "aciklama": "25 Nisan 1915 çıkarmasının yapıldığı koy; Anzak anma alanı ve Atatürk'ün Anzak analarına mesajı yazıtı yakında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Anzak%20Koyu%20%28Ar%C4%B1burnu%29%2C%20Ar%C4%B1burnu%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "kanlisirt-lone-pine",
+  "ad": "Kanlısırt (Lone Pine) Anıtı",
+  "kategori": "kultur",
+  "alt_kategori": "Şehitlik / Anıt",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kanlısırt, Eceabat",
+  "lat": 40.230283,
+  "lng": 26.287943,
+  "koordinat_kaynagi": "OSM way 348411999",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ağustos 1915'teki ağır çarpışmaların yaşandığı sırt; Avustralya anıtı ve Kanlısırt yazıtı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kanl%C4%B1s%C4%B1rt%20%28Lone%20Pine%29%20An%C4%B1t%C4%B1%2C%20Kanl%C4%B1s%C4%B1rt%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   },
+   {
+    "baslik": "Habertürk – Gelibolu Yarımadası gezilecek yerler",
+    "url": "https://www.haberturk.com/gelibolu-gezi-rehberi-canakkale-destaninin-merkezi-gelibolu-yarimadasi-gezilecek-yerler-listesi-hts-1946331"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "canakkale-destani-tanitim-merkezi",
+  "ad": "Çanakkale Destanı Tanıtım Merkezi (Kabatepe)",
+  "kategori": "muze",
+  "alt_kategori": "Savaş müzesi",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kabatepe, Eceabat",
+  "lat": 40.207257,
+  "lng": 26.281625,
+  "koordinat_kaynagi": "OSM node 2605564781",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çanakkale Savaşları'nı simülasyon ve gösterim salonlarıyla anlatan tanıtım merkezi; 2012'de açıldı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87anakkale%20Destan%C4%B1%20Tan%C4%B1t%C4%B1m%20Merkezi%20%28Kabatepe%29%2C%20Kabatepe%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Habertürk – Gelibolu Yarımadası gezilecek yerler",
+    "url": "https://www.haberturk.com/gelibolu-gezi-rehberi-canakkale-destaninin-merkezi-gelibolu-yarimadasi-gezilecek-yerler-listesi-hts-1946331"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   },
+   {
+    "baslik": "Çanakkale Savaşları Gelibolu Tarihi Alan Başkanlığı",
+    "url": "https://www.canakkaletarihialan.gov.tr/tr"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "kilitbahir-kalesi",
+  "ad": "Kilitbahir Kalesi",
+  "kategori": "kultur",
+  "alt_kategori": "Kale",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kilitbahir Köyü, Eceabat",
+  "lat": 40.147779,
+  "lng": 26.379617,
+  "koordinat_kaynagi": "OSM relation 7330312 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Fatih döneminde yapılan yonca biçimli kale; Boğaz'ın en dar noktasında Çimenlik Kalesi'nin karşısında.",
+  "web": "https://www.kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/kilitbahir-kalesi",
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kilitbahir%20Kalesi%2C%20Kilitbahir%20K%C3%B6y%C3%BC%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Kültür Portalı – Kilitbahir Kalesi",
+    "url": "https://www.kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/kilitbahir-kalesi"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "namazgah-tabyasi",
+  "ad": "Namazgah Tabyası",
+  "kategori": "kultur",
+  "alt_kategori": "Tabya / Açık hava müzesi",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kilitbahir sahili, Eceabat",
+  "lat": 40.145101,
+  "lng": 26.379675,
+  "koordinat_kaynagi": "OSM way 333582249",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kilitbahir'de, kalenin hemen güneyinde açık hava müzesine dönüştürülmüş büyük tabya.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Namazgah%20Tabyas%C4%B1%2C%20Kilitbahir%20sahili%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "seyit-onbasi-aniti",
+  "ad": "Seyit Onbaşı Anıtı ve Rumeli Mecidiye Tabyası",
+  "kategori": "kultur",
+  "alt_kategori": "Şehitlik / Anıt",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kilitbahir'in yaklaşık 1 km güneyi, Eceabat",
+  "lat": 40.140833,
+  "lng": 26.375359,
+  "koordinat_kaynagi": "OSM node 4580396113",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1915'te ağır top mermisini sırtlayan Seyit Onbaşı'nın anıtı; arkasında Rumeli Mecidiye Tabyası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Seyit%20Onba%C5%9F%C4%B1%20An%C4%B1t%C4%B1%20ve%20Rumeli%20Mecidiye%20Tabyas%C4%B1%2C%20Kilitbahir%27in%20yakla%C5%9F%C4%B1k%201%20km%20g%C3%BCneyi%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "seddulbahir-kalesi",
+  "ad": "Seddülbahir Kalesi",
+  "kategori": "kultur",
+  "alt_kategori": "Kale",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Seddülbahir Köyü, Eceabat",
+  "lat": 40.042385,
+  "lng": 26.187636,
+  "koordinat_kaynagi": "OSM way 844800281",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadanın güney ucunda, 1659 tarihli restore edilmiş Osmanlı kalesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sedd%C3%BClbahir%20Kalesi%2C%20Sedd%C3%BClbahir%20K%C3%B6y%C3%BC%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "bigali-ataturk-evi",
+  "ad": "Bigalı Köyü Atatürk Evi Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Ev müzesi",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Bigalı Köyü, Eceabat",
+  "lat": 40.235718,
+  "lng": 26.359732,
+  "koordinat_kaynagi": "OSM node 1483545640 (Bigalı köy merkezi) – köy düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Nisan 1915'te karargâh olarak kullanılan ev; bugün müze.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bigal%C4%B1%20K%C3%B6y%C3%BC%20Atat%C3%BCrk%20Evi%20M%C3%BCzesi%2C%20Bigal%C4%B1%20K%C3%B6y%C3%BC%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "piri-reis-muzesi",
+  "ad": "Piri Reis Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Tarih müzesi",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Tuğsavul Caddesi, Gelibolu",
+  "lat": 40.405884,
+  "lng": 26.671442,
+  "koordinat_kaynagi": "OSM way 1078489558",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gelibolu limanındaki taş kulede, Gelibolulu denizci ve haritacı Piri Reis'e adanmış müze; harita reprodüksiyonları.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Piri%20Reis%20M%C3%BCzesi%2C%20Tu%C4%9Fsavul%20Caddesi%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Enuygun – Gelibolu'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gelibolu-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "gelibolu-savas-muzesi",
+  "ad": "Gelibolu Savaş Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Savaş müzesi",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kore Kahramanlar Caddesi, Alaeddin Mah., Gelibolu",
+  "lat": 40.406583,
+  "lng": 26.6679181,
+  "koordinat_kaynagi": "OSM way 1386668651 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Askerlerin kişisel eşyaları ve mektuplarının sergilendiği küçük savaş müzesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gelibolu%20Sava%C5%9F%20M%C3%BCzesi%2C%20Kore%20Kahramanlar%20Caddesi%2C%20Alaeddin%20Mah.%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Enuygun – Gelibolu'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gelibolu-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "gelibolu-mevlevihanesi",
+  "ad": "Gelibolu Mevlevihanesi",
+  "kategori": "kultur",
+  "alt_kategori": "Tarihi yapı",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Mevlevihane Caddesi No:5, Yazıcızade Mah., Gelibolu",
+  "lat": 40.4151893,
+  "lng": 26.6758069,
+  "koordinat_kaynagi": "OSM way 601115426 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "17. yüzyıldan kalma büyük Mevlevi dergâhı; sakin, ruhani bir durak.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gelibolu%20Mevlevihanesi%2C%20Mevlevihane%20Caddesi%20No%3A5%2C%20Yaz%C4%B1c%C4%B1zade%20Mah.%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Enuygun – Gelibolu'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gelibolu-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "bayrakli-baba-turbesi",
+  "ad": "Bayraklı Baba Türbesi ve Gelibolu Feneri",
+  "kategori": "kultur",
+  "alt_kategori": "Türbe / Fener",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Fener mevkii, Gelibolu",
+  "lat": 40.41,
+  "lng": 26.6799,
+  "koordinat_kaynagi": "Wikidata Q131390756 (P625, ~10 m hassasiyet); fener için OSM node 2299167839",
+  "koordinat_guven": "orta",
+  "aciklama": "Türk bayraklarıyla donatılmış türbe ve hemen yanındaki Gelibolu Feneri; Boğaz'ın girişine bakan manzara.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bayrakl%C4%B1%20Baba%20T%C3%BCrbesi%20ve%20Gelibolu%20Feneri%2C%20Fener%20mevkii%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Enuygun – Gelibolu'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gelibolu-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "komur-limani",
+  "ad": "Kömür Limanı",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj / Dalış",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Değirmendüzü – Fındıklı, Gelibolu (Saros Körfezi)",
+  "lat": 40.4564388,
+  "lng": 26.5113051,
+  "koordinat_kaynagi": "OSM way 380778128 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Saros'ta berrak sulu koy; dalışçıların gözdesi, piknik ve yüzme için ideal.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=K%C3%B6m%C3%BCr%20Liman%C4%B1%2C%20De%C4%9Firmend%C3%BCz%C3%BC%20%E2%80%93%20F%C4%B1nd%C4%B1kl%C4%B1%2C%20Gelibolu%20%28Saros%20K%C3%B6rfezi%29",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @onurkoyunncu",
+    "url": "https://www.instagram.com/p/CvFgV1lIFmS/"
+   },
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Enuygun – Gelibolu'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gelibolu-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "fatma-kadin-plaji",
+  "ad": "Fatma Kadın Plajı",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Güneyli Köyü yakını, Gelibolu",
+  "lat": 40.506777,
+  "lng": 26.67903,
+  "koordinat_kaynagi": "OSM node 12006329278",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sığ ve berrak denizli popüler plaj; Temmuz–Ağustos'ta kalabalık.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Fatma%20Kad%C4%B1n%20Plaj%C4%B1%2C%20G%C3%BCneyli%20K%C3%B6y%C3%BC%20yak%C4%B1n%C4%B1%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "buyuk-kemikli-burnu",
+  "ad": "Büyük Kemikli Burnu",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Suvla, Eceabat",
+  "lat": 40.316399,
+  "lng": 26.216871,
+  "koordinat_kaynagi": "OSM node 2618222372",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadanın batı ucunda kaya oluşumları ve gün batımı manzarası; Tuzla Gölü'ndeki flamingolar yakında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=B%C3%BCy%C3%BCk%20Kemikli%20Burnu%2C%20Suvla%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "suvla-koyu",
+  "ad": "Suvla Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Suvla, Eceabat",
+  "lat": 40.303527,
+  "lng": 26.231253,
+  "koordinat_kaynagi": "OSM relation 12739896",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ağustos 1915 çıkarmasının yapıldığı geniş koy; sakin plajları var.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Suvla%20Koyu%2C%20Suvla%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "morto-koyu",
+  "ad": "Morto Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Seddülbahir yakını, Eceabat",
+  "lat": 40.051402,
+  "lng": 26.213475,
+  "koordinat_kaynagi": "OSM way 256126617",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Şehitler Abidesi'ne yakın geniş ve sığ koy; Fransız Savaş Mezarlığı hemen yanında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Morto%20Koyu%2C%20Sedd%C3%BClbahir%20yak%C4%B1n%C4%B1%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   },
+   {
+    "baslik": "Enuygun – Gelibolu'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gelibolu-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "cimpe-kalesi",
+  "ad": "Çimpe Kalesi",
+  "kategori": "kultur",
+  "alt_kategori": "Kale",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Bolayır yakını, Gelibolu",
+  "lat": 40.496498,
+  "lng": 26.734238,
+  "koordinat_kaynagi": "OSM node 4353187835",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Osmanlı'nın Rumeli'ye ilk ayak bastığı yer olarak bilinen tepedeki kale kalıntısı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87impe%20Kalesi%2C%20Bolay%C4%B1r%20yak%C4%B1n%C4%B1%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "namik-kemal-kabri",
+  "ad": "Namık Kemal'in Kabri (Bolayır)",
+  "kategori": "kultur",
+  "alt_kategori": "Türbe",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Bolayır Köyü, Gelibolu",
+  "lat": 40.515775,
+  "lng": 26.755731,
+  "koordinat_kaynagi": "OSM way 331386190",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Şair Namık Kemal'in mezarı; Şehzade Süleyman Paşa Türbesi'nin yanında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Nam%C4%B1k%20Kemal%27in%20Kabri%20%28Bolay%C4%B1r%29%2C%20Bolay%C4%B1r%20K%C3%B6y%C3%BC%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "1915-canakkale-koprusu",
+  "ad": "1915 Çanakkale Köprüsü",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Sütlüce (Gelibolu) – Lapseki arası",
+  "lat": 40.339679,
+  "lng": 26.6368129,
+  "koordinat_kaynagi": "OSM way 1011312818 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gelibolu ile Lapseki'yi bağlayan dünyanın en uzun orta açıklıklı asma köprüsü; yarımadaya karayolu girişi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=1915%20%C3%87anakkale%20K%C3%B6pr%C3%BCs%C3%BC%2C%20S%C3%BCtl%C3%BCce%20%28Gelibolu%29%20%E2%80%93%20Lapseki%20aras%C4%B1",
+  "kaynaklar": [
+   {
+    "baslik": "Yolcu360 – Gelibolu Gezilecek Yerler",
+    "url": "https://yolcu360.com/blog/gelibolu-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Köprü il sınırları içinde Gelibolu ile Lapseki arasında; koordinat köprü gövdesinin ortası.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "suvla-sarap-kilye",
+  "ad": "Suvla Şarap Fabrikası & Kilye Suvla Lokanta",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap evi",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "İsmetpaşa Mah., Çınarlıdere Mevkii, Eceabat",
+  "lat": 40.179068,
+  "lng": 26.352376,
+  "koordinat_kaynagi": "OSM way 935340911 (Suvla Şarap)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Art deco cepheli fabrikada şarap ve zeytinyağı turu, 4–6 şaraplık tadım ve yöresel yemekler sunan restoran.",
+  "web": "https://www.suvla.com/",
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Suvla%20%C5%9Earap%20Fabrikas%C4%B1%20%26%20Kilye%20Suvla%20Lokanta%2C%20%C4%B0smetpa%C5%9Fa%20Mah.%2C%20%C3%87%C4%B1narl%C4%B1dere%20Mevkii%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   },
+   {
+    "baslik": "WineTourism – Suvla Wines",
+    "url": "https://www.winetourism.com/winery/suvla-wines/"
+   },
+   {
+    "baslik": "Lonely Planet – Kilye Suvla Lokanta",
+    "url": "https://www-lonelyplanet-com-57e2.imagizer.com/turkey/aegean-coast/eceabat-maydos/restaurants/kilye-suvla-lokanta/a/poi-eat/1492774/360863"
+   },
+   {
+    "baslik": "Wikivoyage – Gallipoli",
+    "url": "https://en.wikivoyage.org/wiki/Gallipoli"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "liman-balik-eceabat",
+  "ad": "Liman Balık Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "İstiklal Caddesi, Eceabat",
+  "lat": 40.1830609,
+  "lng": 26.3594909,
+  "koordinat_kaynagi": "Nominatim: İstiklal Caddesi, Eceabat (OSM way 264520824) – cadde düzeyi, restoranın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Deniz kenarındaki küçük parka bakan, onlarca yıllık müdavimi olan balık restoranı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Liman%20Bal%C4%B1k%20Restaurant%2C%20%C4%B0stiklal%20Caddesi%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Fodor's – Liman Balık Restaurant",
+    "url": "https://fodors.fodors.com/world/europe/turkey/the-sea-of-marmara-and-the-north-aegean/restaurants/reviews/liman-balik-restaurant-484590"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "yelkenci-restaurant",
+  "ad": "Yelkenci Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Camiikebir Mah., Kore Kahramanlar Cd. No:5, Liman Meydanı, Gelibolu",
+  "lat": 40.406583,
+  "lng": 26.6679181,
+  "koordinat_kaynagi": "Aynı caddedeki Gelibolu Savaş Müzesi (OSM way 1386668651) konumu – restoranın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Gelibolu liman meydanında balık restoranı; Gelibolu'nun sardalya kültürünü denemek için.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yelkenci%20Restaurant%2C%20Camiikebir%20Mah.%2C%20Kore%20Kahramanlar%20Cd.%20No%3A5%2C%20Liman%20Meydan%C4%B1%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Trip.com – Yelkenci Restaurant",
+    "url": "https://uk.trip.com/restaurant/t%C3%BCrkiye/gelibolu/detail/Yelkenci%20Restaurant-43515884"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kaynaklarda farklı adres de geçiyor (Belediye Cd. No:4); konumu yerinde teyit edin.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "gelibolu-sardalya",
+  "ad": "Gelibolu Sardalya",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Alaeddin Mah., Eski PTT Cd. No:2, Gelibolu",
+  "lat": 40.406382,
+  "lng": 26.670487,
+  "koordinat_kaynagi": "Wanderlog yer sayfası (Google Maps verisi)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Taze sardalya ve mezgitiyle övülen samimi küçük balıkçı; Gelibolu'nun tuzlu sardalya geleneğinin adresi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gelibolu%20Sardalya%2C%20Alaeddin%20Mah.%2C%20Eski%20PTT%20Cd.%20No%3A2%2C%20Gelibolu",
+  "kaynaklar": [
+   {
+    "baslik": "Wanderlog – Gelibolu Sardalya",
+    "url": "https://wanderlog.com/place/details/11943078"
+   },
+   {
+    "baslik": "CNN Türk – Gelibolu'da 200 yıllık lezzet: tuzlu balık",
+    "url": "https://cnnturk.com/yasam/geliboluda-rumlardan-kalma-200-yillik-lezzet-tuzlu-balik-1347423"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "bozcaada-kalesi",
+  "ad": "Bozcaada Kalesi",
+  "kategori": "kultur",
+  "alt_kategori": "Kale",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Bozcaada",
+  "lat": 39.836166,
+  "lng": 26.072368,
+  "koordinat_kaynagi": "OSM way 1536604394",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Limanın hemen yanında, farklı medeniyetlerin izlerini taşıyan adanın simgesi kale.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bozcaada%20Kalesi%2C%20Alaybey%20Mah.%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Bozcaada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/bozcaada-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "polente-feneri",
+  "ad": "Polente Feneri",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Bozcaada",
+  "adres": "Polente Burnu, Bozcaada",
+  "lat": 39.836521,
+  "lng": 25.963636,
+  "koordinat_kaynagi": "OSM node 1579295736",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1861 yapımı fener; adanın en ünlü gün batımı noktası, yakınında rüzgâr gülleri.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Polente%20Feneri%2C%20Polente%20Burnu%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Bozcaada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/bozcaada-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "ayazma-plaji",
+  "ad": "Ayazma Plajı",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Bozcaada",
+  "adres": "Ayazma mevkii, Bozcaada",
+  "lat": 39.812173,
+  "lng": 26.008625,
+  "koordinat_kaynagi": "OSM way 325926026",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Merkeze yaklaşık 3 km, turkuaz denizli ve altyapılı adanın en bilinen plajı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ayazma%20Plaj%C4%B1%2C%20Ayazma%20mevkii%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Bozcaada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/bozcaada-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "ayazma-manastiri",
+  "ad": "Ayazma Manastırı",
+  "kategori": "kultur",
+  "alt_kategori": "Manastır",
+  "bolge": "Bozcaada",
+  "adres": "Ayazma mevkii, Bozcaada",
+  "lat": 39.813755,
+  "lng": 26.014623,
+  "koordinat_kaynagi": "OSM way 1338920047",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1734'e tarihlenen, çınarlar arasında şifalı çeşmesiyle bilinen manastır; Aya Paraskevi yortusu burada yapılır.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ayazma%20Manast%C4%B1r%C4%B1%2C%20Ayazma%20mevkii%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Bozcaada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/bozcaada-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "meryem-ana-kilisesi-bozcaada",
+  "ad": "Meryem Ana Kilisesi",
+  "kategori": "kultur",
+  "alt_kategori": "Kilise",
+  "bolge": "Bozcaada",
+  "adres": "Kireççi Sokak, Cumhuriyet Mah. (Rum Mahallesi), Bozcaada",
+  "lat": 39.8352781,
+  "lng": 26.0688528,
+  "koordinat_kaynagi": "OSM node 3685468316 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1869 yapımı, çan kuleli; adada ibadete açık tek Rum kilisesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Meryem%20Ana%20Kilisesi%2C%20Kire%C3%A7%C3%A7i%20Sokak%2C%20Cumhuriyet%20Mah.%20%28Rum%20Mahallesi%29%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "bozcaada-yerel-tarih-muzesi",
+  "ad": "Bozcaada Yerel Tarih Araştırma Merkezi ve Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Yerel tarih",
+  "bolge": "Bozcaada",
+  "adres": "Emniyet Sokak, Rum Mahallesi, Bozcaada",
+  "lat": 39.834903,
+  "lng": 26.069473,
+  "koordinat_kaynagi": "OSM way 1237837053",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Eski fotoğraflar, bağcılık aletleri ve ada yaşamına dair objelerle küçük yerel tarih müzesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bozcaada%20Yerel%20Tarih%20Ara%C5%9Ft%C4%B1rma%20Merkezi%20ve%20M%C3%BCzesi%2C%20Emniyet%20Sokak%2C%20Rum%20Mahallesi%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Bozcaada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/bozcaada-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "akvaryum-koyu",
+  "ad": "Akvaryum Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Bozcaada",
+  "adres": "Güney kıyısı, Bozcaada (merkeze ~7 km)",
+  "lat": 39.791515,
+  "lng": 26.062011,
+  "koordinat_kaynagi": "OSM node 4836906798",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Berrak suyu ve şnorkel için bilinen, işletmesi olmayan doğal koy.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Akvaryum%20Koyu%2C%20G%C3%BCney%20k%C4%B1y%C4%B1s%C4%B1%2C%20Bozcaada%20%28merkeze%20~7%20km%29",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "vahitin-yeri",
+  "ad": "Vahit'in Yeri",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Ayazma Mevkii, Bozcaada",
+  "lat": 39.813712,
+  "lng": 26.006098,
+  "koordinat_kaynagi": "OSM node 4840438119",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ayazma Plajı'na bakan meyhane; kalamar, Girit ezme, köpoğlu gibi mezeler ve gün batımı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/vahitinyeri/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Vahit%27in%20Yeri%2C%20Cumhuriyet%20Mah.%2C%20Ayazma%20Mevkii%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   },
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   }
+  ],
+  "fiyat": "₺₺",
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "yakamoz-bozcaada",
+  "ad": "Yakamoz Balık Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Yalı Cd. No:14, Bozcaada",
+  "lat": 39.833579,
+  "lng": 26.072444,
+  "koordinat_kaynagi": "OSM node 4833807365",
+  "koordinat_guven": "yuksek",
+  "aciklama": "50'den fazla mezesi ve deniz ürünleriyle adanın en sevilen meyhanelerinden; yıl boyu açık.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yakamoz%20Bal%C4%B1k%20Restaurant%2C%20Alaybey%20Mah.%2C%20Yal%C4%B1%20Cd.%20No%3A14%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Çanakkale'de Midye Dolma Nerede Yenir?",
+    "url": "https://yemek.com/canakkalede-midye-dolma-nerede-yenir/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   },
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "asma6",
+  "ad": "Asma6 Restoran",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Yalı Cd. No:6, Bozcaada",
+  "lat": 39.833579,
+  "lng": 26.072444,
+  "koordinat_kaynagi": "Aynı caddedeki Yakamoz (OSM node 4833807365) konumu – restoranın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Limanda denize sıfır aile işletmesi; günlük taze mezeler ve imza yemekler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/asma6bozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Asma6%20Restoran%2C%20Alaybey%20Mah.%2C%20Yal%C4%B1%20Cd.%20No%3A6%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": "₺₺₺",
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "bade-i-ask",
+  "ad": "Bade-i Aşk",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Sakarya Sk. No:19, Bozcaada",
+  "lat": 39.835273,
+  "lng": 26.069972,
+  "koordinat_kaynagi": "OSM node 4833808450",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Girit ezme, kabak çiçeği dolması ve ahtapot salatasıyla bilinen samimi meyhane; rezervasyon önerilir.",
+  "web": null,
+  "instagram": "https://www.instagram.com/badeiask/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bade-i%20A%C5%9Fk%2C%20Alaybey%20Mah.%2C%20Sakarya%20Sk.%20No%3A19%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "sandal-bozcaada",
+  "ad": "Sandal",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Alsancak Sk. No:31, Bozcaada",
+  "lat": 39.83552,
+  "lng": 26.070079,
+  "koordinat_kaynagi": "OSM node 4833808460",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Mavi-beyaz meyhane; ada otu salatası, damla sakızlı enginar ve karides güveç.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sandalbozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sandal%2C%20Cumhuriyet%20Mah.%2C%20Alsancak%20Sk.%20No%3A31%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "nevreste-bozcaada",
+  "ad": "Nevreste Bozcaada",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Alsancak Sk. No:22, Bozcaada",
+  "lat": 39.8354605,
+  "lng": 26.0701351,
+  "koordinat_kaynagi": "Nominatim: Alsancak Sokak (OSM way 332427152) – sokak düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Taze mezeler, ara sıcaklar ve balık yemekleri sunan balık restoranı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/nevrestebozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Nevreste%20Bozcaada%2C%20Cumhuriyet%20Mah.%2C%20Alsancak%20Sk.%20No%3A22%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "hasan-tevfik",
+  "ad": "Hasan Tevfik",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Alsancak Sk. No:2, Bozcaada",
+  "lat": 39.8354605,
+  "lng": 26.0701351,
+  "koordinat_kaynagi": "Nominatim: Alsancak Sokak (OSM way 332427152) – sokak düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Sakin bir sokakta yerel meyhane; sardalya ve Rum böreği öne çıkıyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hasan%20Tevfik%2C%20Cumhuriyet%20Mah.%2C%20Alsancak%20Sk.%20No%3A2%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Çanakkale'de Gezilecek Yerler",
+    "url": "https://www.bizevdeyokuz.com/?p=4263"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "madam-antula",
+  "ad": "Madam Antula",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Değirmenler Sk., Bozcaada",
+  "lat": 39.8330156,
+  "lng": 26.0725383,
+  "koordinat_kaynagi": "Nominatim: Değirmenler Sokak (OSM way 491237083) – sokak düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Şef dokunuşlu et yemekleri ve tatlılarıyla bilinen mekân; dönem dönem canlı müzik geceleri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/madamantula/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Madam%20Antula%2C%20Alaybey%20Mah.%2C%20De%C4%9Firmenler%20Sk.%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "salhane",
+  "ad": "Salhane",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Bozcaada",
+  "lat": 39.838373,
+  "lng": 26.069976,
+  "koordinat_kaynagi": "OSM node 5662690338",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kale manzaralı iskelede bar; rezervasyonsuz gidilir, bazı akşamlar canlı müzik.",
+  "web": null,
+  "instagram": "https://www.instagram.com/salhane_bozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Salhane%2C%20Cumhuriyet%20Mah.%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "cinaralti-bozcaada",
+  "ad": "Çınaraltı Kahvesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Çınar Çarşı Cd. No:46, Bozcaada",
+  "lat": 39.834938,
+  "lng": 26.070119,
+  "koordinat_kaynagi": "OSM node 4833807785",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Feribottan inince ilk durak; çınar altında Türk kahvesi, patlıcanlı börek ve damla sakızlı muhallebi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87%C4%B1naralt%C4%B1%20Kahvesi%2C%20Cumhuriyet%20Mah.%2C%20%C3%87%C4%B1nar%20%C3%87ar%C5%9F%C4%B1%20Cd.%20No%3A46%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "cicek-pastanesi",
+  "ad": "Çiçek Pastanesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Bozcaada",
+  "adres": "Atatürk Caddesi, Rum Mahallesi, Bozcaada",
+  "lat": 39.833923,
+  "lng": 26.071206,
+  "koordinat_kaynagi": "OSM node 4833807753",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Damla sakızlı bademli kurabiyesiyle ünlü fırın-pastane; hediyelik almak için ideal.",
+  "web": null,
+  "instagram": "https://www.instagram.com/cicekpastanesibozcaada/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87i%C3%A7ek%20Pastanesi%2C%20Atat%C3%BCrk%20Caddesi%2C%20Rum%20Mahallesi%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "tayyare-pizza",
+  "ad": "Tayyare Pizza",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza",
+  "bolge": "Bozcaada",
+  "adres": "Ayazma Yolu (benzin istasyonu yanı), Bozcaada",
+  "lat": 39.830557,
+  "lng": 26.045974,
+  "koordinat_kaynagi": "OSM node 4840438109",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Uçak temalı, zeytin ve bağ manzaralı adanın en eski pizzacısı.",
+  "web": null,
+  "instagram": "https://www.instagram.com/tayyare_pizza/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tayyare%20Pizza%2C%20Ayazma%20Yolu%20%28benzin%20istasyonu%20yan%C4%B1%29%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – En İyi 10 Bozcaada Mekânı",
+    "url": "https://yemek.com/bozcaada-mekanlari/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "madamin-kahvesi-bozcaada",
+  "ad": "Madam'ın Kahvesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., 20 Eylül Cd. No:49 (Rum Mahallesi), Bozcaada",
+  "lat": 39.835245,
+  "lng": 26.068745,
+  "koordinat_kaynagi": "OSM node 6513744385",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Rum Mahallesi'nde kilise yanında dibek kahvesi molası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Madam%27%C4%B1n%20Kahvesi%2C%20Cumhuriyet%20Mah.%2C%2020%20Eyl%C3%BCl%20Cd.%20No%3A49%20%28Rum%20Mahallesi%29%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "coffee-shelter",
+  "ad": "Coffee Shelter",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Çınar Çeşme Sk. No:5, Bozcaada",
+  "lat": 39.8340594,
+  "lng": 26.0708796,
+  "koordinat_kaynagi": "Nominatim: Çınar Çeşme Sokak (OSM way 490734377) – sokak düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Üçüncü dalga kahve dükkânı; evcil hayvan dostu.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Coffee%20Shelter%2C%20Alaybey%20Mah.%2C%20%C3%87%C4%B1nar%20%C3%87e%C5%9Fme%20Sk.%20No%3A5%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "sapa-bozcaada",
+  "ad": "Sapa",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar",
+  "bolge": "Bozcaada",
+  "adres": "Cumhuriyet Mah., Atatürk Cd. No:54, Bozcaada",
+  "lat": 39.8353601,
+  "lng": 26.0693876,
+  "koordinat_kaynagi": "Nominatim: Atatürk Caddesi (OSM way 332427116) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Adanın popüler kokteyl barı; sezonda rezervasyon önerilir.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sapa%2C%20Cumhuriyet%20Mah.%2C%20Atat%C3%BCrk%20Cd.%20No%3A54%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Biz Evde Yokuz – Bozcaada mekân önerileri",
+    "url": "https://www.bizevdeyokuz.com/?p=91202"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "corvus-bozcaada",
+  "ad": "Corvus (Şarap evi)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap evi",
+  "bolge": "Bozcaada",
+  "adres": "Merkez, Bozcaada",
+  "lat": 39.83432,
+  "lng": 26.069736,
+  "koordinat_kaynagi": "OSM node 4833807813 (Corvus Vineyards – merkezdeki satış/tadım noktası)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ödüllü Bozcaada şaraplarını kadehle tadabileceğiniz şarap evi; bağları adanın güneyinde.",
+  "web": "http://www.corvus.com.tr",
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Corvus%20%28%C5%9Earap%20evi%29%2C%20Merkez%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Lonely Planet – Corvus Vineyard",
+    "url": "https://www.lonelyplanet.com/turkey/bozcaada/attractions/corvus-vineyard/a/poi-sig/1542394/1319654"
+   },
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   },
+   {
+    "baslik": "GoTürkiye – Bozcaada üzüm bağları rotası",
+    "url": "https://goturkiye.com/tr/vineyards/bozcaada-uzumbaglari-rotasi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "talay-sarap",
+  "ad": "Talay Şarap Satış Mağazası (Meydan)",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap evi",
+  "bolge": "Bozcaada",
+  "adres": "Alaybey Mah., Çınar Çeşme Sk. No:14, Bozcaada",
+  "lat": 39.834612,
+  "lng": 26.070527,
+  "koordinat_kaynagi": "Wanderlog yer sayfası (Google Maps verisi)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "1948'den beri adada şarap yapan aile firmasının merkezdeki tadım ve satış noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Talay%20%C5%9Earap%20Sat%C4%B1%C5%9F%20Ma%C4%9Fazas%C4%B1%20%28Meydan%29%2C%20Alaybey%20Mah.%2C%20%C3%87%C4%B1nar%20%C3%87e%C5%9Fme%20Sk.%20No%3A14%2C%20Bozcaada",
+  "kaynaklar": [
+   {
+    "baslik": "Wanderlog – Talay Şarap Satış Mağazası (Meydan)",
+    "url": "https://wanderlog.com/place/details/210575/talay-şarap-satış-mağazası-meydan"
+   },
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "amadeus-sarap",
+  "ad": "Amadeus Şarap Fabrikası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap evi",
+  "bolge": "Bozcaada",
+  "adres": "Bozcaada (merkezin batısı)",
+  "lat": 39.83324,
+  "lng": 26.054925,
+  "koordinat_kaynagi": "OSM node 4840438099",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Avusturyalı Gareis ailesinin bağ ve şarap evi; adanın butik şarap üreticilerinden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Amadeus%20%C5%9Earap%20Fabrikas%C4%B1%2C%20Bozcaada%20%28merkezin%20bat%C4%B1s%C4%B1%29",
+  "kaynaklar": [
+   {
+    "baslik": "Lonely Planet – Amadeus Vineyard",
+    "url": "https://www.lonelyplanet.com/points-of-interest/amadeus-vineyard/1542395"
+   },
+   {
+    "baslik": "Oggusto – Bozcaada seyahat rehberi",
+    "url": "https://www.oggusto.com/seyahat/bozcaada-seyahat-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "zeytinlikoy",
+  "ad": "Zeytinliköy (Agios Theodoros)",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Gökçeada",
+  "adres": "Zeytinli, Gökçeada",
+  "lat": 40.1900766,
+  "lng": 25.8716122,
+  "koordinat_kaynagi": "OSM node 1483612960",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Taş sokaklı tarihi Rum köyü; dibek kahvesi, sakızlı muhallebi ve Patrik Bartholomeos'un doğduğu ev.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Zeytinlik%C3%B6y%20%28Agios%20Theodoros%29%2C%20Zeytinli%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "tepekoy",
+  "ad": "Tepeköy (Agridia)",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Gökçeada",
+  "adres": "Tepeköy, Gökçeada",
+  "lat": 40.190907,
+  "lng": 25.833219,
+  "koordinat_kaynagi": "OSM node 2309224506",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Taverna kültürüyle bilinen tepedeki Rum köyü; akşam yemeği ve müzik için.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tepek%C3%B6y%20%28Agridia%29%2C%20Tepek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "kalekoy-kale",
+  "ad": "Kaleköy ve Kale",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Gökçeada",
+  "adres": "Kaleköy, Gökçeada",
+  "lat": 40.234105,
+  "lng": 25.898894,
+  "koordinat_kaynagi": "OSM node 4069424916 (Kale)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Liman köyü ve tepedeki kale kalıntısı; gün batımı ve restoranlarıyla adanın en hareketli noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kalek%C3%B6y%20ve%20Kale%2C%20Kalek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Gökçeada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gokceada-da-gezilecek-yerler/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "eski-bademli",
+  "ad": "Eski Bademli",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Gökçeada",
+  "adres": "Bademli, Gökçeada",
+  "lat": 40.2216848,
+  "lng": 25.9080145,
+  "koordinat_kaynagi": "OSM node 2309224500",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Semadirek manzaralı taş sokaklı tarihi köy; köy kahveleri ve gün batımı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Eski%20Bademli%2C%20Bademli%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "derekoy-gokceada",
+  "ad": "Dereköy",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Gökçeada",
+  "adres": "Dereköy, Gökçeada",
+  "lat": 40.151378,
+  "lng": 25.770987,
+  "koordinat_kaynagi": "OSM node 2309224501",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Adanın en büyük eski Rum köyü; mermer tekneli tarihi çamaşırhaneler ve Aya Marina Kilisesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Derek%C3%B6y%2C%20Derek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "aydincik-plaji",
+  "ad": "Aydıncık (Kefalos) Plajı",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gökçeada",
+  "adres": "Aydıncık, Gökçeada",
+  "lat": 40.144481,
+  "lng": 25.974819,
+  "koordinat_kaynagi": "OSM node 8996018382",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Rüzgâr sörfü ve kitesurf merkezi uzun kumsal; Tuz Gölü hemen arkasında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ayd%C4%B1nc%C4%B1k%20%28Kefalos%29%20Plaj%C4%B1%2C%20Ayd%C4%B1nc%C4%B1k%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @boraozkent (Gökçeada Windsurf Club)",
+    "url": "https://www.instagram.com/p/CRgMT1SFj-X/"
+   },
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "Enuygun – Gökçeada'da gezilecek yerler",
+    "url": "https://www.enuygun.com/bilgi/gokceada-da-gezilecek-yerler/"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "tuz-golu-gokceada",
+  "ad": "Tuz Gölü",
+  "kategori": "gezi",
+  "alt_kategori": "Doğa / Kuş gözlemi",
+  "bolge": "Gökçeada",
+  "adres": "Eşelek – Aydıncık arkası, Gökçeada",
+  "lat": 40.1321285,
+  "lng": 25.9579665,
+  "koordinat_kaynagi": "OSM way 40708951 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yazın tuzla kaplanan sığ lagün; flamingolar ve şifalı kabul edilen kara çamuru.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tuz%20G%C3%B6l%C3%BC%2C%20E%C5%9Felek%20%E2%80%93%20Ayd%C4%B1nc%C4%B1k%20arkas%C4%B1%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "yildiz-koyu",
+  "ad": "Yıldız Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gökçeada",
+  "adres": "Kaleköy – Yeni Bademli arası, Gökçeada",
+  "lat": 40.234241,
+  "lng": 25.903798,
+  "koordinat_kaynagi": "OSM way 403547763",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Sualtı Milli Parkı sınırlarında, kaya heykelleri ve şnorkel için bilinen koy.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z%20Koyu%2C%20Kalek%C3%B6y%20%E2%80%93%20Yeni%20Bademli%20aras%C4%B1%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "marmaros-selalesi",
+  "ad": "Marmaros Şelalesi",
+  "kategori": "gezi",
+  "alt_kategori": "Doğa yürüyüşü",
+  "bolge": "Gökçeada",
+  "adres": "Dereköy – Uğurlu kuzeyi, Gökçeada",
+  "lat": 40.180879,
+  "lng": 25.769729,
+  "koordinat_kaynagi": "OSM node 4102086407",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Orman içinde yürüyüşle ulaşılan şelale; serin vadi ve doğa yürüyüşü.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Marmaros%20%C5%9Eelalesi%2C%20Derek%C3%B6y%20%E2%80%93%20U%C4%9Furlu%20kuzeyi%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "peynir-kayaliklari",
+  "ad": "Peynir Kayalıkları (Kaşkaval Burnu)",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Gökçeada",
+  "adres": "Kaşkaval Burnu, Gökçeada",
+  "lat": 40.239969,
+  "lng": 25.945315,
+  "koordinat_kaynagi": "OSM node 4069458224",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Katman katman peynir dilimlerini andıran jeolojik kaya oluşumları.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Peynir%20Kayal%C4%B1klar%C4%B1%20%28Ka%C5%9Fkaval%20Burnu%29%2C%20Ka%C5%9Fkaval%20Burnu%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "laz-koyu",
+  "ad": "Laz Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gökçeada",
+  "adres": "Güney sahili, Gökçeada",
+  "lat": 40.099193,
+  "lng": 25.782006,
+  "koordinat_kaynagi": "OSM way 370731138",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Poyrazda bile sakin kalan sığ koy; çocuklu aileler için uygun.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Laz%20Koyu%2C%20G%C3%BCney%20sahili%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "gizli-liman",
+  "ad": "Gizli Liman",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gökçeada",
+  "adres": "Uğurlu yakını, Gökçeada",
+  "lat": 40.124736,
+  "lng": 25.672025,
+  "koordinat_kaynagi": "OSM way 403472695",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Adanın batı ucunda bakir koy; sakin deniz ve gün batımı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gizli%20Liman%2C%20U%C4%9Furlu%20yak%C4%B1n%C4%B1%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "CNN Türk – Gökçeada gezilecek yerler listesi",
+    "url": "https://www.cnnturk.com/seyahat/gokceada-gezilecek-yerler-listesi-gokceadada-gorulmesi-gereken-yerler-ve-yapilacaklar-listesi-1646175"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "gokceada-kent-muzesi",
+  "ad": "Gökçeada Kent Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Kent müzesi",
+  "bolge": "Gökçeada",
+  "adres": "Hamam Sokak No:6, Fatih Mah., Gökçeada Merkez",
+  "lat": 40.1941307,
+  "lng": 25.90366,
+  "koordinat_kaynagi": "OSM way 433799880 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ada merkezinde, Gökçeada'nın yerel tarihini ve gündelik yaşamını anlatan küçük kent müzesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6k%C3%A7eada%20Kent%20M%C3%BCzesi%2C%20Hamam%20Sokak%20No%3A6%2C%20Fatih%20Mah.%2C%20G%C3%B6k%C3%A7eada%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kaynakta yalnızca adı geçiyor; açılış saatlerini gitmeden teyit edin.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "ilissos-imbros",
+  "ad": "İlissos İmbros",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Gökçeada",
+  "adres": "Zeytinliköy, Gökçeada",
+  "lat": 40.1900766,
+  "lng": 25.8716122,
+  "koordinat_kaynagi": "OSM node 1483612960 (Zeytinli köy merkezi) – köy düzeyi, restoranın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Restore edilmiş tarihi zeytinyağı değirmeninde, mevsime göre değişen menü; Rum usulü musakka, beğendili ahtapot.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0lissos%20%C4%B0mbros%2C%20Zeytinlik%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Zeytinliköy'de zamanın durduğu sofra: İlissos İmbros",
+    "url": "https://www.oggusto.com/gastronomi/zeytinlikoyde-zamanin-durdugu-sofra-ilissos-imbros"
+   },
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "barba-yorgo",
+  "ad": "Barba Yorgo Taverna",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gökçeada",
+  "adres": "Tepeköy, Gökçeada",
+  "lat": 40.192066,
+  "lng": 25.834285,
+  "koordinat_kaynagi": "OSM way 1003036322",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Tepeköy'ün ünlü tavernası; oğlak tandır, ev şarapları ve canlı müzik.",
+  "web": "https://barbayorgo.com/",
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Barba%20Yorgo%20Taverna%2C%20Tepek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   },
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "son-vapur-imroz",
+  "ad": "Son Vapur Meyhane",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gökçeada",
+  "adres": "Zeytinliköy girişi, Gökçeada",
+  "lat": 40.189937,
+  "lng": 25.874827,
+  "koordinat_kaynagi": "OSM node 6533084685",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Balık simidi, beğendili ahtapot ve oğlak eti; canlı müzikli meyhane ve butik otel.",
+  "web": "https://sonvapurimroz.com/",
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Son%20Vapur%20Meyhane%2C%20Zeytinlik%C3%B6y%20giri%C5%9Fi%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "madam-paraskevi",
+  "ad": "Madam Paraskevi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Gökçeada",
+  "adres": "Zeytinliköy No:308, Gökçeada",
+  "lat": 40.1900766,
+  "lng": 25.8716122,
+  "koordinat_kaynagi": "OSM node 1483612960 (Zeytinli köy merkezi) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Dibek kahvesi, sakızlı muhallebi, Selanik tatlısı ve ev yapımı dondurma.",
+  "web": null,
+  "instagram": "https://www.instagram.com/madamparaskevi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Madam%20Paraskevi%2C%20Zeytinlik%C3%B6y%20No%3A308%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "imroz-kapari",
+  "ad": "İmroz Kapari",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Gökçeada",
+  "adres": "Zeytinliköy, Gökçeada",
+  "lat": 40.1900766,
+  "lng": 25.8716122,
+  "koordinat_kaynagi": "OSM node 1483612960 (Zeytinli köy merkezi) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Oğlak tandır, mezeler ve ada ürünleri.",
+  "web": null,
+  "instagram": "https://www.instagram.com/imrozkapari/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0mroz%20Kapari%2C%20Zeytinlik%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "meraklis-taverna",
+  "ad": "Meraklis Taverna",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gökçeada",
+  "adres": "Tepeköy Yolu No:246, Tepeköy, Gökçeada",
+  "lat": 40.191147,
+  "lng": 25.833129,
+  "koordinat_kaynagi": "OSM way 996650034",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Müzikli taverna havasında mezeler; Tepeköy akşamlarının adresi.",
+  "web": "https://meraklistaverna.com/",
+  "instagram": "https://www.instagram.com/meraklis_taverna/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Meraklis%20Taverna%2C%20Tepek%C3%B6y%20Yolu%20No%3A246%2C%20Tepek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "patika-balik",
+  "ad": "Patika Balık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık",
+  "bolge": "Gökçeada",
+  "adres": "Barbaros Sk. No:56, Kaleköy, Gökçeada",
+  "lat": 40.2335474,
+  "lng": 25.8985823,
+  "koordinat_kaynagi": "Nominatim: Kaleköy (OSM relation 18658574) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Denize yakın oturma, taze balık ve soğuk mezeler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/patikabalik/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Patika%20Bal%C4%B1k%2C%20Barbaros%20Sk.%20No%3A56%2C%20Kalek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "imroz-poseidon",
+  "ad": "İmroz Poseidon",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gökçeada",
+  "adres": "Belgüzar Hanım Sk. No:42, Kaleköy, Gökçeada",
+  "lat": 40.233587,
+  "lng": 25.896906,
+  "koordinat_kaynagi": "OSM node 4323232773",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Gün batımı manzaralı; ızgara ahtapot, karides güveç ve geniş meze masası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/imrozposeidon/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0mroz%20Poseidon%2C%20Belg%C3%BCzar%20Han%C4%B1m%20Sk.%20No%3A42%2C%20Kalek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   },
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "eleni-rum-tavernasi",
+  "ad": "Eleni Rum Tavernası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Gökçeada",
+  "adres": "Kaleköy Limanı, Gökçeada",
+  "lat": 40.231612,
+  "lng": 25.894888,
+  "koordinat_kaynagi": "OSM node 4356172390",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Liman manzaralı Rum tavernası; vişneli yaprak sarma, kalamar dolması.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Eleni%20Rum%20Tavernas%C4%B1%2C%20Kalek%C3%B6y%20Liman%C4%B1%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Gökçeada gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/gokceada-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "limnos-ada-lokantasi",
+  "ad": "Limnos Ada Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ev yemekleri",
+  "bolge": "Gökçeada",
+  "adres": "Çınarlı, Gökçeada Merkez",
+  "lat": 40.1915412,
+  "lng": 25.9057219,
+  "koordinat_kaynagi": "Nominatim: Çınarlı (OSM node 8243905043) – mahalle düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Oğlak tandır, hünkâr beğendi ve zeytinyağlılarla esnaf lokantası.",
+  "web": null,
+  "instagram": "https://www.instagram.com/gokceadalimnosadalokantasi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Limnos%20Ada%20Lokantas%C4%B1%2C%20%C3%87%C4%B1narl%C4%B1%2C%20G%C3%B6k%C3%A7eada%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "mustafanin-kayfesi",
+  "ad": "Mustafa'nın Kayfesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı",
+  "bolge": "Gökçeada",
+  "adres": "Kaleköy Kilisesi Meydanı, Kaleköy, Gökçeada",
+  "lat": 40.2335474,
+  "lng": 25.8985823,
+  "koordinat_kaynagi": "Nominatim: Kaleköy (OSM relation 18658574) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Köy kahvaltısı: yerel peynir, zeytin, reçel ve karadut şurubu.",
+  "web": null,
+  "instagram": "https://www.instagram.com/mustafaninkayfesi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mustafa%27n%C4%B1n%20Kayfesi%2C%20Kalek%C3%B6y%20Kilisesi%20Meydan%C4%B1%2C%20Kalek%C3%B6y%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "dan-bakery-gokceada",
+  "ad": "Dan Bakery Gökçeada",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Gökçeada",
+  "adres": "Kadri Üçok Cd. No:8A, Çınarlı Mah., Gökçeada",
+  "lat": 40.1925747,
+  "lng": 25.9040667,
+  "koordinat_kaynagi": "Nominatim: Kadri Üçok Caddesi (OSM way 432562421) – cadde düzeyi",
+  "koordinat_guven": "orta",
+  "aciklama": "Kahve, kruvasan ve sandviç; vegan ve glutensiz seçenekler.",
+  "web": null,
+  "instagram": "https://www.instagram.com/danbakerycoffee/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dan%20Bakery%20G%C3%B6k%C3%A7eada%2C%20Kadri%20%C3%9C%C3%A7ok%20Cd.%20No%3A8A%2C%20%C3%87%C4%B1narl%C4%B1%20Mah.%2C%20G%C3%B6k%C3%A7eada",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Gökçeada mekânları",
+    "url": "https://yemek.com/gokceada-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "troia-oren-yeri",
+  "ad": "Troia (Troya) Ören Yeri",
+  "kategori": "kultur",
+  "alt_kategori": "Antik kent",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Tevfikiye Köyü, Çanakkale Merkez",
+  "lat": 39.957361,
+  "lng": 26.238011,
+  "koordinat_kaynagi": "OSM way 423938794",
+  "koordinat_guven": "yuksek",
+  "aciklama": "UNESCO Dünya Mirası listesindeki efsanevi Troya antik kenti; kazı alanı ve tahta at replikası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Troia%20%28Troya%29%20%C3%96ren%20Yeri%2C%20Tevfikiye%20K%C3%B6y%C3%BC%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Türkiye Müzeleri – Troya Ören Yeri",
+    "url": "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2020-canakkale-archaeological-site-of-troy/2020/4"
+   },
+   {
+    "baslik": "Wikipedia – Troy Museum",
+    "url": "https://www.wikipedia.com/wiki/Troy_Museum"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "troya-muzesi",
+  "ad": "Troya Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Arkeoloji müzesi",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Tevfikiye Köyü, Çanakkale Merkez",
+  "lat": 39.955276,
+  "lng": 26.249266,
+  "koordinat_kaynagi": "OSM way 1033194996",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Ören yerinin yaklaşık 800 m doğusunda, bölgenin arkeolojik buluntularını toplayan modern müze; her gün açık (resmi bilgi notuna göre).",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Troya%20M%C3%BCzesi%2C%20Tevfikiye%20K%C3%B6y%C3%BC%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "T.C. Kültür ve Turizm Bakanlığı – Troya Müzesi bilgi notu (PDF)",
+    "url": "https://www.turkishmuseums.com/Uploads/Müze/Dosya/6976969a-f945-46eb-bcf3-61513ab56687.pdf"
+   },
+   {
+    "baslik": "Wikipedia – Troy Museum",
+    "url": "https://www.wikipedia.com/wiki/Troy_Museum"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "assos-antik-kenti",
+  "ad": "Assos Antik Kenti ve Athena Tapınağı",
+  "kategori": "kultur",
+  "alt_kategori": "Antik kent",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behramkale Köyü, Ayvacık",
+  "lat": 39.490745,
+  "lng": 26.336849,
+  "koordinat_kaynagi": "OSM way 249314420 (Temple of Athena)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Behramkale'nin tepesindeki Athena Tapınağı'ndan Midilli'ye uzanan efsanevi manzara; antik tiyatro ve nekropol.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Antik%20Kenti%20ve%20Athena%20Tap%C4%B1na%C4%9F%C4%B1%2C%20Behramkale%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   },
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   },
+   {
+    "baslik": "Yolcu360 – Assos gezilecek yerler (Behramkale)",
+    "url": "https://yolcu360.com/blog/assos-gezilecek-yerler-behramkale/"
+   },
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "behramkale-koyu",
+  "ad": "Behramkale Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behramkale, Ayvacık",
+  "lat": 39.49232,
+  "lng": 26.33514,
+  "koordinat_kaynagi": "OSM way 231109538",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Antik kente tırmanan taş evli köy; köy meydanında kahve ve el işi tezgâhları.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Behramkale%20K%C3%B6y%C3%BC%2C%20Behramkale%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   },
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   },
+   {
+    "baslik": "Yolcu360 – Assos gezilecek yerler (Behramkale)",
+    "url": "https://yolcu360.com/blog/assos-gezilecek-yerler-behramkale/"
+   },
+   {
+    "baslik": "Daily Sabah – How to visit Assos, Mount Ida region right",
+    "url": "https://www.dailysabah.com/life/travel/how-to-visit-assos-mount-ida-region-right/amp"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "assos-iskele",
+  "ad": "Assos İskele (Behram İskelesi)",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "İskele mevkii, Behramkale, Ayvacık",
+  "lat": 39.4854036,
+  "lng": 26.339721,
+  "koordinat_kaynagi": "OSM node 2395153982 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Taş otellerle çevrili küçük antik liman; denize karşı yemek ve gün batımı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20%C4%B0skele%20%28Behram%20%C4%B0skelesi%29%2C%20%C4%B0skele%20mevkii%2C%20Behramkale%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   },
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   },
+   {
+    "baslik": "Yolcu360 – Assos gezilecek yerler (Behramkale)",
+    "url": "https://yolcu360.com/blog/assos-gezilecek-yerler-behramkale/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "apollon-smintheion",
+  "ad": "Apollon Smintheus (Smintheion) Ören Yeri",
+  "kategori": "kultur",
+  "alt_kategori": "Antik kent",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Gülpınar, Ayvacık",
+  "lat": 39.536199,
+  "lng": 26.117743,
+  "koordinat_kaynagi": "OSM way 478361435",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Farelere hükmeden Apollon'a adanmış tapınak, Roma hamamları ve küçük müzesiyle kutsal alan.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Apollon%20Smintheus%20%28Smintheion%29%20%C3%96ren%20Yeri%2C%20G%C3%BClp%C4%B1nar%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "NTV – Çanakkale'de farelere hükmeden tanrı ve kült: Smintheion",
+    "url": "https://www.ntv.com.tr/galeri/n-life/gezi/canakkalede-farelere-hukmeden-tanri-ve-kult-smintheion,Qm4fRv0nMUyvfFb-KBvxeA"
+   },
+   {
+    "baslik": "KVMGM – Apollon Smintheus (Smintheion) PDF",
+    "url": "https://kvmgm.ktb.gov.tr/Eklenti/91349,canakkale-apollo-smintheus-smintheionpdf.pdf?0"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "alexandria-troas",
+  "ad": "Alexandria Troas Ören Yeri",
+  "kategori": "kultur",
+  "alt_kategori": "Antik kent",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Dalyan Köyü (Kestanbolluk), Ezine",
+  "lat": 39.751832,
+  "lng": 26.158277,
+  "koordinat_kaynagi": "OSM way 350088064",
+  "koordinat_guven": "yuksek",
+  "aciklama": "MÖ 310'da kurulan liman kenti; tiyatro, stadyum ve hamam kalıntıları.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Alexandria%20Troas%20%C3%96ren%20Yeri%2C%20Dalyan%20K%C3%B6y%C3%BC%20%28Kestanbolluk%29%2C%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Türkiye Müzeleri – Alexandria Troas Ören Yeri",
+    "url": "https://www.turkishmuseums.com/museum/detail/2017-canakkale-alexandria-troas-archaeological-site/2017/4"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "babakale-kalesi",
+  "ad": "Babakale Kalesi",
+  "kategori": "kultur",
+  "alt_kategori": "Kale",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Babakale Köyü, Ayvacık",
+  "lat": 39.47936,
+  "lng": 26.064307,
+  "koordinat_kaynagi": "OSM relation 10311636",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Anadolu'nun en batı ucunda, 1726'da korsanlara karşı yaptırılan son Osmanlı kalesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Babakale%20Kalesi%2C%20Babakale%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @seyahatmekigi",
+    "url": "https://www.instagram.com/p/DeKKaEusieh/"
+   },
+   {
+    "baslik": "Wikipedia – Babakale Castle",
+    "url": "https://en.wikipedia.org/wiki/Babakale_Castle"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "baba-burnu",
+  "ad": "Baba Burnu (Lekton)",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Babakale, Ayvacık",
+  "lat": 39.4795843,
+  "lng": 26.0634742,
+  "koordinat_kaynagi": "OSM node 1581231888 (Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Anadolu'nun (ve Asya kıtasının) en batı noktası; gün batımı manzarası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Baba%20Burnu%20%28Lekton%29%2C%20Babakale%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Wikipedia – Lectum",
+    "url": "https://en.wikipedia.com/wiki/Lectum"
+   },
+   {
+    "baslik": "Wikipedia – Babakale Castle",
+    "url": "https://en.wikipedia.org/wiki/Babakale_Castle"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "adatepe-koyu",
+  "ad": "Adatepe Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Adatepe, Ayvacık",
+  "lat": 39.569381,
+  "lng": 26.619281,
+  "koordinat_kaynagi": "OSM node 669931375",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kaz Dağları eteğinde taş evli, Arnavut kaldırımlı korunmuş köy; çınar altında köy kahvesi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Adatepe%20K%C3%B6y%C3%BC%2C%20Adatepe%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @gezimim",
+    "url": "https://www.instagram.com/p/DdGplMGg6Cc/"
+   },
+   {
+    "baslik": "Instagram · @seyahatmekigi",
+    "url": "https://www.instagram.com/p/DeKKaEusieh/"
+   },
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Adatepe Köyü",
+    "url": "https://www.bizevdeyokuz.com/?p=17698"
+   },
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   },
+   {
+    "baslik": "Yemek.com – Kaz Dağları: nereye gidilir, ne yenir",
+    "url": "https://yemek.com/kaz-daglari-nereye-gidilir-ne-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "zeus-altari",
+  "ad": "Zeus Altarı",
+  "kategori": "gezi",
+  "alt_kategori": "Manzara",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Adatepe köyü girişi, Ayvacık",
+  "lat": 39.560459,
+  "lng": 26.617888,
+  "koordinat_kaynagi": "OSM node 6008643261",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Zeus'un Troya Savaşı'nı izlediğine inanılan kaya; Edremit Körfezi'ne kuşbakışı manzara, gün batımı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Zeus%20Altar%C4%B1%2C%20Adatepe%20k%C3%B6y%C3%BC%20giri%C5%9Fi%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   },
+   {
+    "baslik": "Yemek.com – Kaz Dağları: nereye gidilir, ne yenir",
+    "url": "https://yemek.com/kaz-daglari-nereye-gidilir-ne-yenir/"
+   },
+   {
+    "baslik": "Yeni Asır – Zeus'un seyir tepesinden efsaneler diyarına",
+    "url": "https://www.yeniasir.com.tr/gundem/2026/10/07/zeusun-seyir-tepesinden-efsaneler-diyarina"
+   },
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "adatepe-zeytinyagi-muzesi",
+  "ad": "Adatepe Zeytinyağı Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Zeytinyağı müzesi",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Çanakkale–İzmir yolu, Küçükkuyu, Ayvacık",
+  "lat": 39.547252,
+  "lng": 26.601161,
+  "koordinat_kaynagi": "OSM way 940333977",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Eski zeytinyağı presleri ve üretim araçlarıyla bölgenin zeytin kültürünü anlatan müze.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Adatepe%20Zeytinya%C4%9F%C4%B1%20M%C3%BCzesi%2C%20%C3%87anakkale%E2%80%93%C4%B0zmir%20yolu%2C%20K%C3%BC%C3%A7%C3%BCkkuyu%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   },
+   {
+    "baslik": "Biz Evde Yokuz – Adatepe Köyü",
+    "url": "https://www.bizevdeyokuz.com/?p=17698"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "yesilyurt-koyu",
+  "ad": "Yeşilyurt Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeşilyurt, Ayvacık",
+  "lat": 39.55654,
+  "lng": 26.571016,
+  "koordinat_kaynagi": "OSM node 2395154056",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Taş evleri ve çiçekli sokaklarıyla Kaz Dağları'nın en sevilen köylerinden; akşam yürüyüşü.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ye%C5%9Filyurt%20K%C3%B6y%C3%BC%2C%20Ye%C5%9Filyurt%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @gezimim",
+    "url": "https://www.instagram.com/p/DdGplMGg6Cc/"
+   },
+   {
+    "baslik": "Instagram · @seyahatmekigi",
+    "url": "https://www.instagram.com/p/DeKKaEusieh/"
+   },
+   {
+    "baslik": "Yemek.com – Kaz Dağları: nereye gidilir, ne yenir",
+    "url": "https://yemek.com/kaz-daglari-nereye-gidilir-ne-yenir/"
+   },
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   },
+   {
+    "baslik": "Milliyet – Kaz Dağları'nda gezilecek yerler",
+    "url": "https://www.milliyet.com.tr/molatik/doga/kaz-daglarinda-gezilecek-yerler-yemyesil-bir-yolculuk-sizi-bekliyor-6746861"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kadirga-koyu",
+  "ad": "Kadırga Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Büyükhusun yakını, Assos, Ayvacık",
+  "lat": 39.490294,
+  "lng": 26.373607,
+  "koordinat_kaynagi": "OSM way 231109568 (Kadırga Plajı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Assos'un doğusunda sakin, berrak sulu koy.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kad%C4%B1rga%20Koyu%2C%20B%C3%BCy%C3%BCkhusun%20yak%C4%B1n%C4%B1%2C%20Assos%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   },
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   },
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sutuven-hasanboguldu",
+  "ad": "Sütüven Şelalesi ve Hasanboğuldu",
+  "kategori": "gezi",
+  "alt_kategori": "Doğa yürüyüşü",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kazdağı Milli Parkı, Zeytinli girişi (Edremit)",
+  "lat": 39.6447383,
+  "lng": 26.9183478,
+  "koordinat_kaynagi": "OSM node 4994896154 (Sütüven Hasanboğuldu Piknik Alanı, Nominatim)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Orman içinde kısa yürüyüşle ulaşılan şelale ve buz gibi sulu gölet; Kazdağı'nın en bilinen doğa durağı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=S%C3%BCt%C3%BCven%20%C5%9Eelalesi%20ve%20Hasanbo%C4%9Fuldu%2C%20Kazda%C4%9F%C4%B1%20Milli%20Park%C4%B1%2C%20Zeytinli%20giri%C5%9Fi%20%28Edremit%29",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   },
+   {
+    "baslik": "Yemek.com – Kaz Dağları: nereye gidilir, ne yenir",
+    "url": "https://yemek.com/kaz-daglari-nereye-gidilir-ne-yenir/"
+   },
+   {
+    "baslik": "Milliyet – Kaz Dağları'nda gezilecek yerler",
+    "url": "https://www.milliyet.com.tr/molatik/doga/kaz-daglarinda-gezilecek-yerler-yemyesil-bir-yolculuk-sizi-bekliyor-6746861"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "İdari olarak Balıkesir (Edremit) sınırında; milli parkta ateş yakmak yasak.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "assos-koyum",
+  "ad": "Assos Köyüm Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ev yemekleri",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behramkale Köyü, Ayvacık",
+  "lat": 39.49321,
+  "lng": 26.335497,
+  "koordinat_kaynagi": "OSM node 5778324174",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Behramkale köyünde manzaralı, uygun fiyatlı ev yemekleri; kadınbudu köfte ve kemalpaşa tatlısı (alkol yok).",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20K%C3%B6y%C3%BCm%20Restaurant%2C%20Behramkale%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Fodor's – Assos Köyüm Restaurant",
+    "url": "https://fodors.fodors.com/world/europe/turkey/the-sea-of-marmara-and-the-north-aegean/restaurants/reviews/assos-koyum-restaurant-484660"
+   },
+   {
+    "baslik": "Wanderlog – Assos restoran listesi",
+    "url": "https://wanderlog.com/list/geoCategory/202463/"
+   }
+  ],
+  "fiyat": "₺",
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "uzun-ev-assos",
+  "ad": "Uzun Ev",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behramkale Köyü sahili (İskele), Ayvacık",
+  "lat": 39.4854036,
+  "lng": 26.339721,
+  "koordinat_kaynagi": "Behram İskelesi (OSM node 2395153982) – iskele düzeyi, restoranın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Assos limanında; midye dolma, ızgara ahtapot, kalamar ve gün batımı manzarası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Uzun%20Ev%2C%20Behramkale%20K%C3%B6y%C3%BC%20sahili%20%28%C4%B0skele%29%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   },
+   {
+    "baslik": "Wanderlog – Assos restoran listesi",
+    "url": "https://wanderlog.com/list/geoCategory/202463/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "etem-ile-aslinin-yeri",
+  "ad": "Etem ile Aslı'nın Yeri",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meyhane",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Bektaş Köyü, Sivrice Koyu No:44, Ayvacık",
+  "lat": 39.4699,
+  "lng": 26.2361,
+  "koordinat_kaynagi": "Aynı koydaki Sivrice Faros Restaurant (OSM way 942470895) yakını – koy düzeyi, restoranın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Eski köy kahvesinden dönüşen Ege meyhanesi; pancar sarması, kuzu gerdan, barbun ve kireçte kabak tatlısı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Etem%20ile%20Asl%C4%B1%27n%C4%B1n%20Yeri%2C%20Bekta%C5%9F%20K%C3%B6y%C3%BC%2C%20Sivrice%20Koyu%20No%3A44%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   },
+   {
+    "baslik": "Wanderlog – Assos restoran listesi",
+    "url": "https://wanderlog.com/list/geoCategory/202463/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": "Kaynaktaki etemileaslininyeri.com alan adı Aralık 2026'da çözümlenemedi; gitmeden açık olduğunu teyit edin.",
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "mavi-kapi-assos",
+  "ad": "Mavi Kapı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Ev yemekleri",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behram Köyü, Ayvacık",
+  "lat": 39.492806,
+  "lng": 26.334411,
+  "koordinat_kaynagi": "OSM node 10087470177 (Behram köy merkezi) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Samimi aile işletmesi; mezeler, ev yemekleri ve gün batımı manzarası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mavi%20Kap%C4%B1%2C%20Behram%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "dutburnu-kafe",
+  "ad": "Dutburnu Kafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sokakağzı, Assos, Ayvacık",
+  "lat": 39.467464,
+  "lng": 26.210421,
+  "koordinat_kaynagi": "Sokakağzı Plajı (OSM way 1481249498) – koy düzeyi, kafenin kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Midilli manzaralı çay bahçesi; gözleme, saç kavurma ve keçi sütü sütlaç.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dutburnu%20Kafe%2C%20Sokaka%C4%9Fz%C4%B1%2C%20Assos%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "yahya-usta-dondurma",
+  "ad": "Meşhur Yahya Usta Assos Dondurmacısı",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kadırga Plajı, Assos, Ayvacık",
+  "lat": 39.490294,
+  "lng": 26.373607,
+  "koordinat_kaynagi": "Kadırga Plajı (OSM way 231109568) – plaj düzeyi, dükkânın kendi konumu değil",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Assos'un en popüler dondurmacısı; bal-badem ve karadut dondurması.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Yahya%20Usta%20Assos%20Dondurmac%C4%B1s%C4%B1%2C%20Kad%C4%B1rga%20Plaj%C4%B1%2C%20Assos%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   },
+   {
+    "baslik": "Wanderlog – Assos restoran listesi",
+    "url": "https://wanderlog.com/list/geoCategory/202463/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "assos-club-beyaz",
+  "ad": "Assos Club Beyaz",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behram Köyü, Kadırga Koyu No:13, Ayvacık",
+  "lat": 39.492577,
+  "lng": 26.371354,
+  "koordinat_kaynagi": "OSM node 3114350840",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kendi zeytinyağıyla yapılan yemekler, ızgaralar ve özel plajıyla deniz kenarı restoran-otel.",
+  "web": "https://www.assosclubbeyaz.com/",
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Club%20Beyaz%2C%20Behram%20K%C3%B6y%C3%BC%2C%20Kad%C4%B1rga%20Koyu%20No%3A13%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Assos mekânları",
+    "url": "https://yemek.com/assos-mekanlari/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "margu-adatepe",
+  "ad": "Margu Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Adatepe Köyü, Ayvacık",
+  "lat": 39.569381,
+  "lng": 26.619281,
+  "koordinat_kaynagi": "OSM node 669931375 (Adatepe köy merkezi) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Taze makarna, fırın etleri ve bal kabağı çorbası sunan şık restoran; akşam rezervasyon önerilir.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Margu%20Restaurant%2C%20Adatepe%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "refika-kafe-adatepe",
+  "ad": "Refika Kafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Adatepe Köyü, Ayvacık",
+  "lat": 39.569381,
+  "lng": 26.619281,
+  "koordinat_kaynagi": "OSM node 669931375 (Adatepe köy merkezi) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Terasından köy ve yeşil manzara izlenen kafe; yerel lezzetler.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Refika%20Kafe%2C%20Adatepe%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Kaz Dağları: nereye gidilir, ne yenir",
+    "url": "https://yemek.com/kaz-daglari-nereye-gidilir-ne-yenir/"
+   },
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "nadas-firin",
+  "ad": "Nadas Fırın",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeşilyurt köy meydanı, Ayvacık",
+  "lat": 39.55654,
+  "lng": 26.571016,
+  "koordinat_kaynagi": "OSM node 2395154056 (Yeşilyurt köy merkezi) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Ekşi mayalı ekmek, kruvasan ve tartlarıyla artizan fırın-kafe.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Nadas%20F%C4%B1r%C4%B1n%2C%20Ye%C5%9Filyurt%20k%C3%B6y%20meydan%C4%B1%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "cakir-kahvalti-evi",
+  "ad": "Çakır Kahvaltı Evi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeşilyurt Köyü, Ayvacık",
+  "lat": 39.557506,
+  "lng": 26.570285,
+  "koordinat_kaynagi": "OSM node 12088572569",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yeşilyurt'ta uzun köy kahvaltıları için samimi adres.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%87ak%C4%B1r%20Kahvalt%C4%B1%20Evi%2C%20Ye%C5%9Filyurt%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Yemek.com – Kaz Dağları: nereye gidilir, ne yenir",
+    "url": "https://yemek.com/kaz-daglari-nereye-gidilir-ne-yenir/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "avlu-124",
+  "ad": "Avlu 124 Coffee Bar",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kayalar Köyü, Ayvacık",
+  "lat": 39.5389213,
+  "lng": 26.4572477,
+  "koordinat_kaynagi": "Nominatim: Kayalar (OSM node 2395153998) – köy düzeyi",
+  "koordinat_guven": "dusuk",
+  "aciklama": "Cold brew, zeytin aromalı kokteyl ve ekşi mayalı sandviç; rezervasyonsuz kahve-kokteyl bar.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Avlu%20124%20Coffee%20Bar%2C%20Kayalar%20K%C3%B6y%C3%BC%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Oggusto – Kaz Dağları gezi rehberi",
+    "url": "https://www.oggusto.com/seyahat/yurtici/kaz-daglari-gezi-rehberi"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "web"
+ },
+ {
+  "id": "inci-sen-lokantasi",
+  "ad": "İnci Şen Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Esnaf lokantası",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Dörtyol, Işıklar, Çanakkale Merkez",
+  "lat": 40.1431427,
+  "lng": 26.4838083,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Dörtyol'da ev yemeği yapan lokanta. Pastırmalı kuru fasulye salı ve perşembe günleri çıkıyor.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0nci%20%C5%9Een%20Lokantas%C4%B1%20D%C3%B6rtyol%2C%20I%C5%9F%C4%B1klar%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @atakanuslu",
+    "url": "https://www.instagram.com/p/DfowVQHo4AN/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "tabiat-ciftligi",
+  "ad": "Tabi-at Çiftliği",
+  "kategori": "gezi",
+  "alt_kategori": "At çiftliği / Doğa",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Sarıcaeli, Çanakkale Merkez",
+  "lat": 40.1211478,
+  "lng": 26.446005,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Şehre yakın at çiftliği; hafta sonu kaçamağı için önerilmiş.",
+  "web": null,
+  "instagram": "https://www.instagram.com/tabiatciftligi17/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tabi-at%20%C3%87iftli%C4%9Fi%20Sar%C4%B1caeli%2C%20%C3%87anakkale%20Merkez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @anneetasdemir",
+    "url": "https://www.instagram.com/p/DffOAt8gd9b/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sono-house",
+  "ad": "Sono House",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar / Canlı müzik",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kıyı AVM üst katı, Atatürk Cd. No:318, Barbaros",
+  "lat": 40.1235277,
+  "lng": 26.4091454,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Boğaz manzaralı kokteyl bar; canlı müzik ve DJ geceleri. Her gün 17.00–02.00 açık.",
+  "web": null,
+  "instagram": "https://www.instagram.com/sonohousemusic/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sono%20House%20K%C4%B1y%C4%B1%20AVM%20%C3%BCst%20kat%C4%B1%2C%20Atat%C3%BCrk%20Cd.%20No%3A318%2C%20Barbaros",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalenenerede",
+    "url": "https://www.instagram.com/p/DeH2z9LRGaL/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "millassos",
+  "ad": "MillAssos",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Köy restoranı",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Süleymanköy 64, Ayvacık",
+  "lat": 39.6488743,
+  "lng": 26.4459055,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kaz Dağları'nda eski değirmen restoranı; sonbaharda mantar yürüyüşü ve sofrası düzenliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/millassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=MillAssos%20S%C3%BCleymank%C3%B6y%2064%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @millassos",
+    "url": "https://www.instagram.com/p/De3no5LsWN8/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kangirli-koyu",
+  "ad": "Kangırlı Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Kangırlı, Lapseki",
+  "lat": 40.23069,
+  "lng": 26.577883,
+  "koordinat_kaynagi": "OSM node 2405898575 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Lapseki'nin sakin, yeşil köylerinden; doğa ve köy hayatı.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kang%C4%B1rl%C4%B1%20K%C3%B6y%C3%BC%20Kang%C4%B1rl%C4%B1%2C%20Lapseki",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @medyabogaz",
+    "url": "https://www.instagram.com/p/DfAiv6HNRhr/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "hidirlar-kaplicasi",
+  "ad": "Hıdırlar Kaplıcası",
+  "kategori": "gezi",
+  "alt_kategori": "Kaplıca / Doğa",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Hıdırlar Köyü, Yenice",
+  "lat": 39.8455153,
+  "lng": 27.175521,
+  "koordinat_kaynagi": "OSM node 1484592168 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Sıcak suyun topraktan fokurdayarak çıktığı doğal kaynak.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=H%C4%B1d%C4%B1rlar%20Kapl%C4%B1cas%C4%B1%20H%C4%B1d%C4%B1rlar%20K%C3%B6y%C3%BC%2C%20Yenice",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalekasifleri",
+    "url": "https://www.instagram.com/p/De6e3jzNHKK/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "ayitdere-goleti",
+  "ad": "Ayıtdere Göleti",
+  "kategori": "gezi",
+  "alt_kategori": "Doğa / Kuş gözlemi",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Otlukdere, Biga",
+  "lat": 40.3461941,
+  "lng": 27.0649505,
+  "koordinat_kaynagi": "OSM relation 16854559",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Biga'da gölet; binlerce pelikanın konakladığı görüntülendi.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ay%C4%B1tdere%20G%C3%B6leti%20Otlukdere%2C%20Biga",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @mavi_yesil_rota17",
+    "url": "https://www.instagram.com/p/Dd_f6G9Ng69/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "hidrolik-cafe",
+  "ad": "Hidrolik Cafe",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahve & Tatlı (çocuklu)",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Troya Cd. No:116/1, Barbaros",
+  "lat": 40.141019,
+  "lng": 26.415778,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çocukların kumandalı iş makineleriyle oynadığı kafe; tatlı ve kahve var.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hidrolik%20Cafe%20Troya%20Cd.%20No%3A116/1%2C%20Barbaros",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @ozzinle",
+    "url": "https://www.instagram.com/p/De4SkvmtiEP/"
+   },
+   {
+    "baslik": "Instagram · @_sudemutlu",
+    "url": "https://www.instagram.com/p/Dd1GGNTCf7A/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "yuvalar-koyu",
+  "ad": "Yuvalar Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Yuvalar, Çan",
+  "lat": 40.0542091,
+  "lng": 27.0806151,
+  "koordinat_kaynagi": "OSM node 2423205573 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Çan'a 4 km; ortasından dere geçen yemyeşil köy.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yuvalar%20K%C3%B6y%C3%BC%20Yuvalar%2C%20%C3%87an",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @byserkanmedya",
+    "url": "https://www.instagram.com/p/DezndRvMSpS/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "ahmetce-koyu",
+  "ad": "Ahmetçe",
+  "kategori": "gezi",
+  "alt_kategori": "Köy / Sahil",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe, Ayvacık",
+  "lat": 39.5486925,
+  "lng": 26.4937589,
+  "koordinat_kaynagi": "Google Maps (köy)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kuzey Ege sahilinde görülmesi önerilen köylerden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ahmet%C3%A7e%20Ahmet%C3%A7e%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @seyahatmekigi",
+    "url": "https://www.instagram.com/p/DeKKaEusieh/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "bezirganlar-koyu",
+  "ad": "Bezirganlar Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Bezirganlar, Biga",
+  "lat": 40.1754004,
+  "lng": 26.9896204,
+  "koordinat_kaynagi": "OSM node 2299167797 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Biga'nın köylerinden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bezirganlar%20K%C3%B6y%C3%BC%20Bezirganlar%2C%20Biga",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @muhammetle.koylere",
+    "url": "https://www.instagram.com/p/DeSRTTcxdta/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "akhilleus-tumulusu",
+  "ad": "Akhilleus Tümülüsü",
+  "kategori": "kultur",
+  "alt_kategori": "Antik / Mitoloji",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeniköy, Ezine",
+  "lat": 39.9171327,
+  "lng": 26.1590635,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Akhilleus'un mezarı olduğuna inanılan höyük; ulaşımı biraz zahmetli.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Akhilleus%20T%C3%BCm%C3%BCl%C3%BCs%C3%BC%20Yenik%C3%B6y%2C%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @melisayddz",
+    "url": "https://www.instagram.com/p/Dcir24hoJy5/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kestanbol-kaplicasi",
+  "ad": "Kestanbol Kaplıcaları",
+  "kategori": "gezi",
+  "alt_kategori": "Kaplıca",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ezine",
+  "lat": 39.7429456,
+  "lng": 26.1893115,
+  "koordinat_kaynagi": "OSM way 1102293683",
+  "koordinat_guven": "yuksek",
+  "aciklama": "'Ölü dirilten su' efsanesiyle bilinen kaplıca.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kestanbol%20Kapl%C4%B1calar%C4%B1%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @melisayddz",
+    "url": "https://www.instagram.com/p/DcbJnYmIJuC/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "cape-assos",
+  "ad": "Cape Assos",
+  "kategori": "konaklama",
+  "alt_kategori": "Butik otel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kayalar 2 Sk. No:10, Ayvacık",
+  "lat": 39.5417283,
+  "lng": 26.452304,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Temiz, güler yüzlü daireler; kahvaltı daireye geliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/capeassos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Cape%20Assos%20Kayalar%202%20Sk.%20No%3A10%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "zena-beach",
+  "ad": "Zena Beach & Bungalows",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj / Beach",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe sahil yolu, Beyaz Yalılar Cd. No:56, Ayvacık",
+  "lat": 39.5260719,
+  "lng": 26.4792108,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "İskeleli plaj; giriş ücreti yok, harcama limiti var.",
+  "web": null,
+  "instagram": "https://www.instagram.com/zenabeachbungalows/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Zena%20Beach%20%26%20Bungalows%20Ahmet%C3%A7e%20sahil%20yolu%2C%20Beyaz%20Yal%C4%B1lar%20Cd.%20No%3A56%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @withofasu",
+    "url": "https://www.instagram.com/p/Dcjrx5HO5XD/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sevketiye-koyu",
+  "ad": "Şevketiye Köyü",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Kuzey İlçeler (Lapseki, Biga, Çan, Yenice)",
+  "adres": "Şevketiye, Lapseki",
+  "lat": 40.396057,
+  "lng": 26.87133,
+  "koordinat_kaynagi": "OSM node 2299168417 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Lapseki'nin köylerinden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eevketiye%20K%C3%B6y%C3%BC%20%C5%9Eevketiye%2C%20Lapseki",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @muhammetle.koylere",
+    "url": "https://www.instagram.com/p/Dd1xQd1MCkl/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "assos-bohemian",
+  "ad": "Assos Bohemian Restaurant",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Pizza / Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behram köyiçi No:66, Ayvacık",
+  "lat": 39.4929222,
+  "lng": 26.3360801,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Hamuru ve malzemesiyle övülen pizzalar; saganaki pizza öne çıkıyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/assosbohemian_restaurant/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Bohemian%20Restaurant%20Behram%20k%C3%B6yi%C3%A7i%20No%3A66%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "biber-evi-assos",
+  "ad": "Biber Evi",
+  "kategori": "konaklama",
+  "alt_kategori": "Tarihi butik otel",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Behram Köyü İçi No:241, Ayvacık",
+  "lat": 39.4927231,
+  "lng": 26.3350988,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Şair Ümit Yaşar Oğuzcan'ın eski evi; konaklamasan bile görmeye değer.",
+  "web": null,
+  "instagram": "https://www.instagram.com/biberevi_assos/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Biber%20Evi%20Behram%20K%C3%B6y%C3%BC%20%C4%B0%C3%A7i%20No%3A241%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "limonata-otel",
+  "ad": "Limonata Otel & Restoran",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Balık / Meze",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Büyükhüsün altı, Sazak mevkii No:17 (Kadırga yanı)",
+  "lat": 39.4996461,
+  "lng": 26.3958995,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Kadırga yanında sakin otel; restoranı bölge mutfağı, deniz ürünleri ve mezeleriyle övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/limonataotel/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Limonata%20Otel%20%26%20Restoran%20B%C3%BCy%C3%BCkh%C3%BCs%C3%BCn%20alt%C4%B1%2C%20Sazak%20mevkii%20No%3A17%20%28Kad%C4%B1rga%20yan%C4%B1%29",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sokakagzi",
+  "ad": "Sokakağzı",
+  "kategori": "gezi",
+  "alt_kategori": "Köy / Koy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sokakağzı, Ayvacık",
+  "lat": 39.4716983,
+  "lng": 26.2009284,
+  "koordinat_kaynagi": "Google Maps (köy)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kuzey Ege lezzet rotasının ilk duraklarından; koy ve plaj.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sokaka%C4%9Fz%C4%B1%20Sokaka%C4%9Fz%C4%B1%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "sivrice-koyu",
+  "ad": "Sivrice Koyu",
+  "kategori": "gezi",
+  "alt_kategori": "Koy / Deniz",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sivrice, Bektaş, Ayvacık",
+  "lat": 39.4663763,
+  "lng": 26.2354444,
+  "koordinat_kaynagi": "Google Maps (yer kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Berrak denizli koy; Kuzey Ege rotasında.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sivrice%20Koyu%20Sivrice%2C%20Bekta%C5%9F%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   },
+   {
+    "baslik": "Instagram · @ebruaykutozturk",
+    "url": "https://www.instagram.com/p/C7ygfwtoVau/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "korubasi-koyu",
+  "ad": "Korubaşı",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Korubaşı, Ayvacık",
+  "lat": 39.515263,
+  "lng": 26.261667,
+  "koordinat_kaynagi": "OSM node 2395154001 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kuzey Ege rotasındaki köylerden.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Koruba%C5%9F%C4%B1%20Koruba%C5%9F%C4%B1%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @iparoneriyor",
+    "url": "https://www.instagram.com/p/DbVPPeQKZ6o/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "eylul-muze",
+  "ad": "Eylül Otomobil ve Traktör Müzesi",
+  "kategori": "muze",
+  "alt_kategori": "Özel müze",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Sahil Kent Sitesi No:1, Geyikli, Ezine",
+  "lat": 39.8196378,
+  "lng": 26.1667192,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yaklaşık 100 yıllık klasik otomobil ve traktör koleksiyonu; ailece gezilir.",
+  "web": null,
+  "instagram": "https://www.instagram.com/eylulmuze/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Eyl%C3%BCl%20Otomobil%20ve%20Trakt%C3%B6r%20M%C3%BCzesi%20Sahil%20Kent%20Sitesi%20No%3A1%2C%20Geyikli%2C%20Ezine",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @diloserce",
+    "url": "https://www.instagram.com/p/DaLVfqqO95u/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "flu-cocktail-bar",
+  "ad": "Flu Cocktail Bar",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Bar",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "İskele mevkii, Behramkale Köy Yolu No:40/A",
+  "lat": 39.4863952,
+  "lng": 26.3403081,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Assos iskelesinde kokteyl bar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/flucocktailbar/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Flu%20Cocktail%20Bar%20%C4%B0skele%20mevkii%2C%20Behramkale%20K%C3%B6y%20Yolu%20No%3A40/A",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @senaatmaca_",
+    "url": "https://www.instagram.com/p/DaoD2rNMpwA/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "ada-tiny-house",
+  "ad": "Ada Tiny House Hotel",
+  "kategori": "konaklama",
+  "alt_kategori": "Tiny house / Plaj",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Küçükkuyu–Assos sahil yolu girişi 720. m",
+  "lat": 39.5403553,
+  "lng": 26.5796789,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Denize sıfır tiny house'lar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/adatinybeach/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ada%20Tiny%20House%20Hotel%20K%C3%BC%C3%A7%C3%BCkkuyu%E2%80%93Assos%20sahil%20yolu%20giri%C5%9Fi%20720.%20m",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @adatinybeach",
+    "url": "https://www.instagram.com/p/Dafg9A6NM5G/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "asmadan-winery",
+  "ad": "Asmadan Bağcılık ve Şarapçılık",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Şarap evi / Restoran",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "İsmetpaşa, Topçular Sk. No:42/B, Eceabat",
+  "lat": 40.177837,
+  "lng": 26.3538218,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadanın kendi bağlarından şarap; lazanya ve pizza deneyin, seramik de satıyorlar.",
+  "web": null,
+  "instagram": "https://www.instagram.com/asmadan_winery/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Asmadan%20Ba%C4%9Fc%C4%B1l%C4%B1k%20ve%20%C5%9Earap%C3%A7%C4%B1l%C4%B1k%20%C4%B0smetpa%C5%9Fa%2C%20Top%C3%A7ular%20Sk.%20No%3A42/B%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @rotamdakesfet",
+    "url": "https://www.instagram.com/p/DZrrSukI15T/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "duzenli-borek",
+  "ad": "Düzenli Börek Evi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Kahvaltı / Börek",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Plaj Cd. No:17, Barbaros",
+  "lat": 40.1408545,
+  "lng": 26.4020404,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "60 yıllık börekçi; kıymalı börek efsane deniyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/duzenliborekevi/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCzenli%20B%C3%B6rek%20Evi%20Plaj%20Cd.%20No%3A17%2C%20Barbaros",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "dogan-pastanesi",
+  "ad": "Doğan Pastanesi",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Dondurma / Pastane",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kayserili Ahmet Paşa Cd., feribot iskelesi karşısı",
+  "lat": 40.1514688,
+  "lng": 26.4044472,
+  "koordinat_kaynagi": "OSM node 5868488673",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Feribot iskelesi karşısında dondurmacı; amberli ve portakallı önerilmiş.",
+  "web": null,
+  "instagram": "https://www.instagram.com/pastanedogan/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Do%C4%9Fan%20Pastanesi%20Kayserili%20Ahmet%20Pa%C5%9Fa%20Cd.%2C%20feribot%20iskelesi%20kar%C5%9F%C4%B1s%C4%B1",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "incelik-et-meze",
+  "ad": "İncelik Et ve Meze Lokantası",
+  "kategori": "yeme-icme",
+  "alt_kategori": "Meyhane",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Fetvane Sk. No:13, Kemalpaşa",
+  "lat": 40.1492499,
+  "lng": 26.4014809,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Merkezde keyifli meyhane.",
+  "web": null,
+  "instagram": "https://www.instagram.com/inceliketvemeze/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C4%B0ncelik%20Et%20ve%20Meze%20Lokantas%C4%B1%20Fetvane%20Sk.%20No%3A13%2C%20Kemalpa%C5%9Fa",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kabatepe-plaji",
+  "ad": "Kabatepe Plajı",
+  "kategori": "gezi",
+  "alt_kategori": "Plaj",
+  "bolge": "Gelibolu Yarımadası",
+  "adres": "Kocadere, Eceabat",
+  "lat": 40.1960304,
+  "lng": 26.271441,
+  "koordinat_kaynagi": "Google Maps (yer kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Yarımadada denize girmek için önerilen sakin plaj; yanınıza şemsiye ve su alın.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kabatepe%20Plaj%C4%B1%20Kocadere%2C%20Eceabat",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kepez-sahil",
+  "ad": "Kepez Sahili",
+  "kategori": "gezi",
+  "alt_kategori": "Sahil yürüyüşü",
+  "bolge": "Çanakkale Merkez",
+  "adres": "Kepez",
+  "lat": 40.1108379,
+  "lng": 26.4018021,
+  "koordinat_kaynagi": "Google Maps (Kepez Sahili Parkı)",
+  "koordinat_guven": "orta",
+  "aciklama": "Kısa sahil yürüyüşü için güzel bir başlangıç noktası.",
+  "web": null,
+  "instagram": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kepez%20Sahili%20Kepez",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @herayin6si",
+    "url": "https://www.instagram.com/p/C8NLczxAIYi/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "serenay-camping",
+  "ad": "Serenay Camping Bungalow & Restaurant",
+  "kategori": "konaklama",
+  "alt_kategori": "Kamp / Bungalov",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Ahmetçe altı Yalı mevkii No:107, Ayvacık",
+  "lat": 39.5299422,
+  "lng": 26.5150904,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Assos sahilinde kamp ve bungalov; restoranı var.",
+  "web": null,
+  "instagram": "https://www.instagram.com/serenaycampingbungalow2024/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Serenay%20Camping%20Bungalow%20%26%20Restaurant%20Ahmet%C3%A7e%20alt%C4%B1%20Yal%C4%B1%20mevkii%20No%3A107%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @canakkalegunlugu",
+    "url": "https://www.instagram.com/p/C9H2w80IrOy/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "alis-farm",
+  "ad": "Assos Alis Farm Hotel",
+  "kategori": "konaklama",
+  "alt_kategori": "Çiftlik oteli (çocuklu)",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Balabanlı, Sarnıç altı mevkii No:56, Ayvacık",
+  "lat": 39.4791076,
+  "lng": 26.2349851,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Çocuk dostu çiftlik oteli; Sivrice koyuna 5 dakika.",
+  "web": null,
+  "instagram": "https://www.instagram.com/alisfarmhotelofficial/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Assos%20Alis%20Farm%20Hotel%20Balabanl%C4%B1%2C%20Sarn%C4%B1%C3%A7%20alt%C4%B1%20mevkii%20No%3A56%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @ebruaykutozturk",
+    "url": "https://www.instagram.com/p/C7ygfwtoVau/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "kocakoy",
+  "ad": "Kocaköy",
+  "kategori": "gezi",
+  "alt_kategori": "Köy",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Kocaköy, Ayvacık",
+  "lat": 39.5024769,
+  "lng": 26.1345452,
+  "koordinat_kaynagi": "OSM node 2395153999 (köy merkezi)",
+  "koordinat_guven": "orta",
+  "aciklama": "Yeşil meralar arasında sakin taş köy; Rind Kocaköy taş evinde konaklanabiliyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/rindkocakoy/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Kocak%C3%B6y%20Kocak%C3%B6y%2C%20Ayvac%C4%B1k",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @calmandearthy",
+    "url": "https://www.instagram.com/p/CoCDTKoDfDL/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ },
+ {
+  "id": "gulet-tiny-house",
+  "ad": "Gulet Tiny House Hotel",
+  "kategori": "konaklama",
+  "alt_kategori": "Tiny house / Restoran",
+  "bolge": "Güney / Kaz Dağları",
+  "adres": "Yeşilyurt Köyü İskelesi, Assos Yolu 800. m",
+  "lat": 39.5406645,
+  "lng": 26.5799298,
+  "koordinat_kaynagi": "Google Maps (işletme kaydı)",
+  "koordinat_guven": "yuksek",
+  "aciklama": "Denize sıfır tiny house otel; restoranı konaklamadan da açık, mezeleri övülüyor.",
+  "web": null,
+  "instagram": "https://www.instagram.com/gulettinyhousehotel/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Gulet%20Tiny%20House%20Hotel%20Ye%C5%9Filyurt%20K%C3%B6y%C3%BC%20%C4%B0skelesi%2C%20Assos%20Yolu%20800.%20m",
+  "kaynaklar": [
+   {
+    "baslik": "Instagram · @ozlemkesifte",
+    "url": "https://www.instagram.com/p/CfuEMoyKnpo/"
+   },
+   {
+    "baslik": "Instagram · @ozlemkesifte",
+    "url": "https://www.instagram.com/p/CcyPeRkKL_8/"
+   }
+  ],
+  "fiyat": null,
+  "durum_notu": null,
+  "kaynak_tipi": "instagram"
+ }
+]

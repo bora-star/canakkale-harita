@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Çanakkale Rehberi · Gez, Ye, İç</title>
+<meta name="description" content="Çanakkale, Gelibolu, Bozcaada, Gökçeada ve Kaz Dağları için yeme-içme, gezi, kültür ve müze haritası.">
+<meta name="theme-color" content="#0e1116">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Çanakkale Rehberi</h1>
+    <span class="sub">Gez · Ye · İç</span>
+  </div>
+  <input id="q" type="search" placeholder="Mekan, köy, yemek ara…" autocomplete="off">
+  <div class="chips" id="cats"></div>
+  <div class="row2">
+    <select id="region" aria-label="Bölge"><option value="">Tüm bölgeler</option></select>
+    <button id="mineBtn" class="toggle" title="Yalnız Bora'nın Instagram'da kaydettikleri">★ Bora'nın seçtikleri</button>
+    <button id="distBtn" class="toggle">📍 Mesafe</button>
+  </div>
+</header>
+
+<main>
+  <div id="map"></div>
+  <aside id="panel">
+    <div class="grab" id="grab"><span></span></div>
+    <div class="panel-head"><span id="count">Yükleniyor…</span><span id="distLabel"></span></div>
+    <ul id="list"></ul>
+    <footer class="foot">
+      <span>Veri: web araştırması + Instagram kayıtları. Harita © OpenStreetMap katkıcıları.</span>
+      <button id="adminBtn" class="link">Yönetici girişi</button>
+    </footer>
+  </aside>
+</main>
+
+<div id="card" class="card hidden"></div>
+
+<div id="distMenu" class="sheet hidden">
+  <h3>Mesafe neye göre?</h3>
+  <button data-mode="home" id="modeHome">🏠 Evimden <small id="homeInfo"></small></button>
+  <button data-mode="me">🧭 Şu anki konumumdan</button>
+  <button data-mode="off">Mesafeyi gizle</button>
+  <hr>
+  <button id="setHomeGps">🏠 Evimi şu anki konumum yap</button>
+  <button id="setHomeMap">🏠 Evimi haritada seç</button>
+  <button id="clearHome" class="danger-link">Ev konumunu sil</button>
+  <p class="note">Ev konumun yalnız bu cihazda saklanır, kimseyle paylaşılmaz. Mesafeler kuş uçuşudur; gerçek yol için “Yol tarifi”ne bas.</p>
+  <button class="close">Kapat</button>
+</div>
+
+<div id="login" class="sheet hidden">
+  <h3>Yönetici girişi</h3>
+  <form id="loginForm">
+    <input name="email" type="email" placeholder="E-posta" required autocomplete="username">
+    <input name="password" type="password" placeholder="Şifre" required autocomplete="current-password">
+    <button type="submit" class="primary">Giriş yap</button>
+    <p class="err" id="loginErr"></p>
+  </form>
+  <button class="close">Kapat</button>
+</div>
+
+<div id="editor" class="sheet wide hidden"></div>
+
+<div id="toast" class="toast hidden"></div>
+<div id="pickHint" class="pick hidden">Haritada konuma dokun <button id="pickCancel">Vazgeç</button></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
